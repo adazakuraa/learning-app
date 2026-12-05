@@ -3,3 +3,8 @@ code: CL06-09
 title: CIE表色系：XYZ・xy色度図・L*a*b*
 order: 9
 summary: CIE（国際照明委員会）の混色系の表色系と、xy色度図・L*a*b*の見方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 310
+  narration: VOICEVOX:ずんだもん
