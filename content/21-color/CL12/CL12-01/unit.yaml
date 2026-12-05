@@ -3,3 +3,8 @@ code: CL12-01
 title: 室内空間の色彩の基本
 order: 1
 summary: 床・壁・天井の色の使い分けと、面積と明度の考え方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 246
+  narration: VOICEVOX:ずんだもん
