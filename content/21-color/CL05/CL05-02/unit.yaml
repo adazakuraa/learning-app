@@ -3,3 +3,8 @@ code: CL05-02
 title: 色温度
 order: 2
 summary: 光源の色みを温度（K）で表す色温度と、蛍光灯の呼び名を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 249
+  narration: VOICEVOX:ずんだもん

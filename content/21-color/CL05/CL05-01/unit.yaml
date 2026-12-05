@@ -3,3 +3,8 @@ code: CL05-01
 title: 光源の種類
 order: 1
 summary: 太陽光・白熱電球・蛍光灯・LEDなどの光源の特徴を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 253
+  narration: VOICEVOX:ずんだもん
