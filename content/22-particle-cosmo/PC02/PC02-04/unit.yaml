@@ -3,3 +3,8 @@ code: PC02-04
 title: 反粒子と対称性
 order: 4
 summary: 粒子に対して存在する反粒子、対消滅と対生成、そして弱い力が鏡像対称性を破るという発見を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 375
+  narration: VOICEVOX:ずんだもん
