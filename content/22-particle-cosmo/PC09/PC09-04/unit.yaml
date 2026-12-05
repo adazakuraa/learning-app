@@ -3,3 +3,8 @@ code: PC09-04
 title: 最新の課題と今後の観測
 order: 4
 summary: 宇宙論と素粒子物理が直面している最新の課題（ハッブル張力、暗黒エネルギーの変化）と、これから始まる観測計画を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 399
+  narration: VOICEVOX:ずんだもん

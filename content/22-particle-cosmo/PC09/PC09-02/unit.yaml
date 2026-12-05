@@ -3,3 +3,8 @@ code: PC09-02
 title: 物質と反物質の謎
 order: 2
 summary: 宇宙にはなぜ反物質がなく、物質だけが残ったのかという謎と、その手がかり（サハロフの3条件、CPの破れ）を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 397
+  narration: VOICEVOX:ずんだもん
