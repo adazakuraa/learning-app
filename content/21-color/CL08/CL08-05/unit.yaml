@@ -3,3 +3,8 @@ code: CL08-05
 title: 色名と色の対応づけ
 order: 5
 summary: 紛らわしい色名の違いと、色名から色をイメージする練習をします。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 228
+  narration: VOICEVOX:ずんだもん
