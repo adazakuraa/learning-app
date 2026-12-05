@@ -3,3 +3,8 @@ code: CL02-06
 title: 色覚の多様性
 order: 6
 summary: 色の見え方には個人差があること、色覚の型と、見分けにくい色の組み合わせを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 206
+  narration: VOICEVOX:ずんだもん
