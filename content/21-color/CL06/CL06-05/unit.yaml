@@ -3,3 +3,8 @@ code: CL06-05
 title: マンセル表色系①：色相・明度・彩度と記号
 order: 5
 summary: マンセル表色系の基本10色相と、明度・彩度の尺度、記号の読み方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 294
+  narration: VOICEVOX:ずんだもん
