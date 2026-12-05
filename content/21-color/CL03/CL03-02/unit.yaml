@@ -3,3 +3,8 @@ code: CL03-02
 title: 色の同化
 order: 2
 summary: 対比とは逆に、周囲の色に近づいて見える「同化」を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 168
+  narration: VOICEVOX:ずんだもん
