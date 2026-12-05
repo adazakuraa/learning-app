@@ -3,3 +3,8 @@ code: CL02-03
 title: 色覚の仕組み：三色説・反対色説・段階説
 order: 3
 summary: 色が見える仕組みを説明する3つの学説と、それぞれの考え方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 218
+  narration: VOICEVOX:ずんだもん
