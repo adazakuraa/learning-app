@@ -3,3 +3,8 @@ code: CL07-01
 title: PCCSの特徴：色相とトーン
 order: 1
 summary: PCCSが何のための体系か、色相とトーンで色を整理する考え方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 270
+  narration: VOICEVOX:ずんだもん
