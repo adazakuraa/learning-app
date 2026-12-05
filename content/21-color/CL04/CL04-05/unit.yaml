@@ -3,3 +3,8 @@ code: CL04-05
 title: 混色の問題の解き方
 order: 5
 summary: 試験でよく出る混色の問題を、手順を決めて解けるようにします。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 218
+  narration: VOICEVOX:ずんだもん

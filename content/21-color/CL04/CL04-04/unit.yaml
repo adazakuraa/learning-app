@@ -3,3 +3,8 @@ code: CL04-04
 title: 印刷とカラーディスプレイのしくみ
 order: 4
 summary: カラー印刷（CMYK）とディスプレイ（RGB）で色がどのように作られるかを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 246
+  narration: VOICEVOX:ずんだもん
