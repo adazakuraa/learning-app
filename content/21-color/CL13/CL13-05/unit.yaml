@@ -3,3 +3,8 @@ code: CL13-05
 title: 色彩の歴史と文化
 order: 5
 summary: 日本と西洋の色の歴史（冠位十二階、伝統色、ニュートンなど）を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 267
+  narration: VOICEVOX:ずんだもん
