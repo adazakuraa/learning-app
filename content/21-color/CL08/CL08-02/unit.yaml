@@ -3,3 +3,8 @@ code: CL08-02
 title: JIS系統色名：基本色名と修飾語
 order: 2
 summary: 有彩色・無彩色の基本色名と、トーンと色相を表す修飾語の組み立て方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 314
+  narration: VOICEVOX:ずんだもん
