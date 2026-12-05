@@ -3,3 +3,8 @@ code: PC08-02
 title: フリードマン方程式
 order: 2
 summary: アインシュタイン方程式を宇宙全体に当てはめて得られる、宇宙の膨張を決めるフリードマン方程式を、導き方から順に学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 575
+  narration: VOICEVOX:ずんだもん
