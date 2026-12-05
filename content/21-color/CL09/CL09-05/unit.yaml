@@ -3,3 +3,8 @@ code: CL09-05
 title: 色と心身・イメージの測定（SD法）
 order: 5
 summary: 色が心や体に与える影響の捉え方と、色のイメージを測るSD法を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 248
+  narration: VOICEVOX:ずんだもん
