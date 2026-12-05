@@ -3,3 +3,8 @@ code: PC04-01
 title: 標準模型で説明できないこと
 order: 1
 summary: 標準模型が大成功をおさめた一方で、まだ説明できていない謎（暗黒物質、ニュートリノ質量、物質優勢など）を整理します。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 287
+  narration: VOICEVOX:ずんだもん

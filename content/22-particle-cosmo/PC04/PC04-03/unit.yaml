@@ -3,3 +3,8 @@ code: PC04-03
 title: 超弦理論と量子重力
 order: 3
 summary: 重力を量子論に取り込むことの難しさと、その有力候補である超弦理論の考え方を概観します（数式は最小限）。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 317
+  narration: VOICEVOX:ずんだもん
