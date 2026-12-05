@@ -3,3 +3,8 @@ code: CL01-01
 title: 光の正体：電磁波と可視光
 order: 1
 summary: 色の正体である光が電磁波の仲間であること、目に見える波長の範囲を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 264
+  narration: VOICEVOX:ずんだもん
