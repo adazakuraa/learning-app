@@ -151,3 +151,14 @@ questions:
 
 - 各科目の先頭の章（`<prefix>00`）。`chapter.yaml` に `intro: true` を書くと、画面では「第0章」と表示される。
 - 本文と動画台本は `scripts/intro/data.mjs`（概要・学ぶ意味・役立つ場面・コツ）から `node scripts/intro/build.mjs` で生成する。章の一覧は各科目の chapter.yaml から自動で作る。
+
+## 素粒子物理と宇宙物理（content/22-particle-cosmo）
+
+シラバスは `docs/PARTICLE_COSMO_SYLLABUS.md`。色彩検定と同じく、JS ジェネレーターから生成する（直接 `content/` を編集せず、元を直す）。
+
+- 本文・図・クイズ: `scripts/particle/text/chNN.mjs`（章ごと）、`scripts/particle/lib.mjs`、`scripts/particle/svg.mjs`。`node scripts/particle/build.mjs` で書き出す。
+- 図の検査: `node scripts/particle/check-figs.mjs [出力先] [PCxx ...]`（文字の重なり・線と文字の交差・はみ出しを検出し、確認用のコンタクトシートPNGを出力する）。
+- 動画台本: `node scripts/particlevideo/gen.mjs [単元コード ...]` が `source.md` から `video/script.yaml` を作る。数式は直前の行に `<!-- 読み: ... -->` で読み上げ文を書く。英字の読みは `gen.mjs` の `LATIN_WORDS` に追加する。
+- 第0章: `scripts/intro/data.mjs` に定義し、`ONLY=22-particle-cosmo node scripts/intro/build.mjs`。
+- 音声（ずんだもん）とMP4は、`ccr-*` ブランチへの push で CI（`videos.yml`、科目ID `particle-cosmo`）が生成する。
+
