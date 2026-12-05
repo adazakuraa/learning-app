@@ -3,3 +3,8 @@ code: CL14-03
 title: 記号・色名・用語の一問一答
 order: 3
 summary: 色彩検定で問われやすい記号・色名・用語を、一問一答で確認します。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 362
+  narration: VOICEVOX:ずんだもん
