@@ -3,3 +3,8 @@ code: CL10-01
 title: 配色の考え方：調和と不調和
 order: 1
 summary: 配色とは何か、調和・不調和の考え方、配色を決める3つのポイントを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 214
+  narration: VOICEVOX:ずんだもん

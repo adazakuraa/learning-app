@@ -3,3 +3,8 @@ code: CL10-03
 title: 色相による配色
 order: 3
 summary: PCCSの色相差による6種類の配色（同一・隣接・類似・中差・対照・補色）を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 320
+  narration: VOICEVOX:ずんだもん
