@@ -1,0 +1,430 @@
+title: 頻出・ひっかけ項目の総点検
+scenes:
+  - board: whiteboard
+    steps:
+      - say: 「頻出・ひっかけ項目の総点検」です。間違えやすい用語の組み合わせと数値を、一覧で確認します
+        show:
+          - type: title
+            text: 頻出・ひっかけ項目の総点検
+      - say: この単元で、まず覚えてほしいことは、1つです。
+      - say: 試験で間違えやすいのは、似た用語と数値。ここで総点検する。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            text: ① 試験で間違えやすいのは、似た用語と数値。ここで総点検する。
+  - board: whiteboard
+    steps:
+      - say: 次は、混同しやすい用語です。同化。周囲の色に近づいて見える。細かい模様で起こる。
+        show:
+          - type: title
+            text: 混同しやすい用語
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**同化**"
+            text: "**周囲の色に近づいて**見える。**細かい**模様で起こる"
+      - say: 対比。周囲の色から離れて見える、色相・明度・彩度。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**対比**"
+            text: "**周囲の色から離れて**見える（**色相・明度・彩度**）"
+        read: 対比。周囲の色から離れて見える、しきそう・めいど・さいど。
+      - say: 視認性。見つけやすさではなく、はっきり見えて読み取れる度合い。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**視認性**"
+            text: "**見つけやすさ**ではなく、**はっきり見えて**読み取れる度合い"
+        read: しにんせい。見つけやすさではなく、はっきり見えて読み取れる度合い。
+  - board: whiteboard
+    steps:
+      - say: 誘目性。目を引く度合い、目立つ。
+        show:
+          - type: title
+            text: 混同しやすい用語（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**誘目性**"
+            text: "**目を引く**度合い（**目立つ**）"
+        read: ゆうもくせい。目を引く度合い、目立つ。
+      - say: 明視性。見えやすさ、明度差が影響。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**明視性**"
+            text: "**見えやすさ**（**明度差**が影響）"
+        read: めいしせい。見えやすさ、めいど差が影響。
+      - say: 色温度。光の色を温度で示す。単位K。低いと赤み、高いと青み。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**色温度**"
+            text: "**光の色**を**温度**で示す。**単位K**。**低いと赤み、高いと青み**"
+        read: いろおんど。光の色を温度で示す。単位ケルビン。低いと赤み、高いと青み。
+  - board: whiteboard
+    steps:
+      - say: 演色性。照明が物の色を再現する性質。Raで示す。
+        show:
+          - type: title
+            text: 混同しやすい用語（つづき）
+          - type: box
+            color: blue
+            w: 1100
+            title: "**演色性**"
+            text: "**照明が物の色を再現**する性質。**Ra**で示す"
+        read: えんしょくせい。照明が物の色を再現する性質。アールエーで示す。
+      - say: 加法混色。光の混色。混ぜるほど明るく、RGB。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**加法混色**"
+            text: "**光**の混色。**混ぜるほど明るく**、**RGB**"
+        read: 加法混色。光の混色。混ぜるほど明るく、アールジービー。
+      - say: 減法混色。色料の混色。混ぜるほど暗く、CMY。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**減法混色**"
+            text: "**色料**の混色。**混ぜるほど暗く**、**CMY**"
+        read: 減法混色。色料の混色。混ぜるほど暗く、シーエムワイ。
+  - board: whiteboard
+    steps:
+      - say: 顕色系。色票で色を示す。マンセル・PCCS・NCS・オストワルト。
+        show:
+          - type: title
+            text: 混同しやすい用語（つづき）
+          - type: box
+            color: pink
+            w: 1100
+            title: "**顕色系**"
+            text: "**色票**で色を示す。**マンセル・PCCS・NCS・オストワルト**"
+        read: けんしょくけい。色票で色を示す。マンセル・ピーシーシーエス・エヌシーエス・オストワルト。
+      - say: 混色系。混色量で示す。CIE、XYZ。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**混色系**"
+            text: "**混色量**で示す。**CIE（XYZ）**"
+        read: こんしょくけい。混色量で示す。シーアイイー、エックスワイゼット。
+      - say: 等色相面。同じ色相の明度・彩度の面。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**等色相面**"
+            text: "**同じ色相**の**明度・彩度**の面"
+        read: とうしきそうめん。同じしきそうのめいど・さいどの面。
+  - board: whiteboard
+    steps:
+      - say: 次は、数値の総点検です。可視光線の波長。約380〜780nm、360〜830とされる場合もある。
+        show:
+          - type: title
+            text: 数値の総点検
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**可視光線の波長**"
+            text: "**約380〜780 nm**（**360〜830**とされる場合もある）"
+        read: 次は、数値の総点検です。可視光線の波長。約380から780ナノメートル、360から830とされる場合もある。
+      - say: マンセルの色相。10色相、基本5と中間5、100分割。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**マンセルの色相**"
+            text: "**10色相**（基本**5**＋中間**5**）、**100分割**"
+        read: マンセルのしきそう。10しきそう、基本5と中間5、100分割。
+      - say: PCCSの色相。24色相。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**PCCSの色相**"
+            text: "**24色相**"
+        read: ピーシーシーエスのしきそう。24しきそう。
+  - board: whiteboard
+    steps:
+      - say: PCCSのトーン。12トーン、有彩色、明度は9.5段階など。
+        show:
+          - type: title
+            text: 数値の総点検（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**PCCSのトーン**"
+            text: "**12トーン**（**有彩色**）、**明度**は**9.5段階**など"
+        read: ピーシーシーエスのトーン。12トーン、有彩色、めいどは9.5段階など。
+      - say: PCCSの彩度。9段階、1s〜9s。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**PCCSの彩度**"
+            text: "**9段階**（**1s〜9s**）"
+        read: ピーシーシーエスのさいど。9段階、1sから9s。
+      - say: マンセルの明度。0〜10、理想の黒〜白、実際は1〜9.5程度。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**マンセルの明度**"
+            text: "**0〜10**（**理想の黒〜白**）、**実際は1〜9.5**程度"
+        read: マンセルのめいど。0から10、理想の黒から白、実際は1から9.5程度。
+  - board: whiteboard
+    steps:
+      - say: 三原色、加法。赤、R、・緑、G、・青、B。
+        show:
+          - type: title
+            text: 数値の総点検（つづき）
+          - type: box
+            color: blue
+            w: 1100
+            title: "**三原色（加法）**"
+            text: "**赤（R）・緑（G）・青（B）**"
+      - say: 三原色、減法。シアン・マゼンタ・イエロー。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**三原色（減法）**"
+            text: "**シアン・マゼンタ・イエロー**"
+      - say: 視覚の細胞。錐体、明所、3種類、桿体、暗所、1種類。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**視覚の細胞**"
+            text: "**錐体**（明所、**3種類**）、**桿体**（暗所、**1種類**）"
+        read: 視覚の細胞。すいたい、明所、3種類、かんたい、暗所、1種類。
+  - board: whiteboard
+    steps:
+      - say: 日本人男性の色覚特性。約5％、女性約0.2％。
+        show:
+          - type: title
+            text: 数値の総点検（つづき）
+          - type: box
+            color: pink
+            w: 1100
+            title: "**日本人男性の色覚特性**"
+            text: "**約5％**（女性**約0.2％**）"
+        read: 日本人男性のしっかく特性。約5％、女性約0.2％。
+  - board: whiteboard
+    steps:
+      - say: 次は、人物と理論です。ニュートン。プリズム、スペクトル。
+        show:
+          - type: title
+            text: 人物と理論
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**ニュートン**"
+            text: "**プリズム**、**スペクトル**"
+      - say: ヤング・ヘルムホルツ。三色説。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**ヤング・ヘルムホルツ**"
+            text: "**三色説**"
+      - say: ヘリング。反対色説。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**ヘリング**"
+            text: "**反対色説**"
+  - board: whiteboard
+    steps:
+      - say: ゲーテ。『色彩論』。
+        show:
+          - type: title
+            text: 人物と理論（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**ゲーテ**"
+            text: "**『色彩論』**"
+      - say: シュヴルール。同時対比。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**シュヴルール**"
+            text: "**同時対比**"
+      - say: マンセル。マンセル表色系。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**マンセル**"
+            text: "**マンセル表色系**"
+  - board: whiteboard
+    steps:
+      - say: オストワルト。オストワルト表色系。
+        show:
+          - type: title
+            text: 人物と理論（つづき）
+          - type: box
+            color: blue
+            w: 1100
+            title: "**オストワルト**"
+            text: "**オストワルト表色系**"
+      - say: イッテン。バウハウス、色彩対比。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**イッテン**"
+            text: "**バウハウス**、**色彩対比**"
+      - say: ジャッド。4原理。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**ジャッド**"
+            text: "**4原理**"
+  - board: whiteboard
+    steps:
+      - say: ムーン＆スペンサー。面積と幾何学的関係。
+        show:
+          - type: title
+            text: 人物と理論（つづき）
+          - type: box
+            color: pink
+            w: 1100
+            title: "**ムーン＆スペンサー**"
+            text: "**面積と幾何学的関係**"
+  - board: whiteboard
+    steps:
+      - say: 次は、配色用語の整理です。トーン・イン・トーン。同一トーンで色相を変える。
+        show:
+          - type: title
+            text: 配色用語の整理
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**トーン・イン・トーン**"
+            text: "**同一トーン**で**色相**を変える"
+        read: 次は、配色用語の整理です。トーン・イン・トーン。同一トーンでしきそうを変える。
+      - say: トーン・オン・トーン。同一色相でトーンを変える。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**トーン・オン・トーン**"
+            text: "**同一色相**で**トーン**を変える"
+        read: トーン・オン・トーン。同一しきそうでトーンを変える。
+      - say: トーナル。中間色のトーン。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**トーナル**"
+            text: "**中間色のトーン**"
+  - board: whiteboard
+    steps:
+      - say: アクセント。小面積の目立つ色。
+        show:
+          - type: title
+            text: 配色用語の整理（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**アクセント**"
+            text: "**小面積**の**目立つ色**"
+      - say: セパレーション。境界に入れる色。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**セパレーション**"
+            text: "**境界**に**入れる**色"
+      - say: グラデーション。段階的変化。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**グラデーション**"
+            text: "**段階的**変化"
+  - board: whiteboard
+    steps:
+      - say: レペティション。繰り返し。
+        show:
+          - type: title
+            text: 配色用語の整理（つづき）
+          - type: box
+            color: blue
+            w: 1100
+            title: "**レペティション**"
+            text: "**繰り返し**"
+      - say: ビコロール。2色。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**ビコロール**"
+            text: "**2色**"
+      - say: トリコロール。3色。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**トリコロール**"
+            text: "**3色**"
+  - board: whiteboard
+    steps:
+      - say: カマイユ。ほぼ同じで1色に見える。
+        show:
+          - type: title
+            text: 配色用語の整理（つづき）
+          - type: box
+            color: pink
+            w: 1100
+            title: "**カマイユ**"
+            text: "**ほぼ同じ**で**1色**に見える"
+      - say: フォカマイユ。カマイユより少し差がある。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**フォカマイユ**"
+            text: "**カマイユより少し差**がある"
+  - board: whiteboard
+    steps:
+      - say: 次は、ひっかけに注意です。「混ぜるほど明るくなる」のは加法混色。減法は暗くなる。「錐体は暗所」は誤り。錐体＝明所、桿体＝暗所。「色温度が高い＝赤い」は誤り。色温度が高い＝青白い。
+        show:
+          - type: title
+            text: ひっかけに注意
+          - type: list
+            items:
+              - "**「混ぜるほど明るくなる」**のは**加法混色**。**減法**は**暗く**なる。"
+              - "**「錐体は暗所」**は誤り。**錐体＝明所**、**桿体＝暗所**。"
+              - "**「色温度が高い＝赤い」**は誤り。**色温度が高い＝青白い**。"
+        read: 次は、ひっかけに注意です。「混ぜるほど明るくなる」のは加法混色。減法は暗くなる。「すいたいは暗所」は誤り。すいたいイコール明所、かんたいイコール暗所。「いろおんどが高いイコール赤い」は誤り。いろおんどが高いイコール青白い。
+      - say: 「進出色は寒色」は誤り。進出色は暖色、後退色は寒色。「補色どうしを混ぜる、光、と白」、加法混色。色料ならほぼ黒、灰。
+        show:
+          - type: list
+            items:
+              - "**「進出色は寒色」**は誤り。**進出色は暖色**、**後退色は寒色**。"
+              - "**「補色どうしを混ぜる（光）と白**」（**加法混色**）。**色料なら**ほぼ**黒（灰）**。"
+        read: 「進出色はかんしょく」は誤り。進出色はだんしょく、後退色はかんしょく。「ほしょくどうしを混ぜる、光、と白」、加法混色。色料ならほぼ黒、灰。
+  - board: whiteboard
+    steps:
+      - say: 最後に、この単元で覚えることを、もう一度確認しましょう。
+        show:
+          - type: title
+            text: まとめ
+          - type: list
+            items:
+              - ① 試験で間違えやすいのは、似た用語と数値。ここで総点検する。
+      - say: 試験で間違えやすいのは、似た用語と数値。ここで総点検する。これで、この単元は終わりです。

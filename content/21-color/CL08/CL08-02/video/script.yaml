@@ -1,0 +1,307 @@
+title: JIS系統色名：基本色名と修飾語
+scenes:
+  - board: whiteboard
+    steps:
+      - say: 「JIS系統色名：基本色名と修飾語」です。有彩色・無彩色の基本色名と、トーンと色相を表す修飾語の組み立て方を学びます
+        show:
+          - type: title
+            text: JIS系統色名：基本色名と修飾語
+        read: 「ジス系統色名：基本色名と修飾語」です。有彩色・無彩色の基本色名と、トーンとしきそうを表す修飾語の組み立て方を学びます
+      - say: この単元で、まず覚えてほしいことは、3つです。
+      - say: 有彩色の基本色名、赤・黄赤・黄・黄緑・緑・青緑・青・青紫・紫・赤紫の10色。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            text: ① 有彩色の基本色名：赤・黄赤・黄・黄緑・緑・青緑・青・青紫・紫・赤紫の10色。
+      - say: 無彩色の基本色名、白・灰色・黒の3色。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            text: ② 無彩色の基本色名：白・灰色・黒の3色。
+      - say: 系統色名は、明度・彩度の修飾語、と、色相の修飾語、と基本色名の順で組み立てる。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            text: ③ 系統色名は、（明度・彩度の修飾語）＋（色相の修飾語）＋基本色名の順で組み立てる。
+        read: 系統色名は、めいど・さいどの修飾語、と、しきそうの修飾語、と基本色名の順で組み立てる。
+  - board: whiteboard
+    steps:
+      - say: 次は、有彩色の基本色名です。図で確認しましょう。
+        show:
+          - type: title
+            text: 有彩色の基本色名
+          - type: image
+            src: basic.svg
+            at:
+              - 110
+              - 188
+            w: 1060
+      - say: 基本色名の図です。色や形、位置関係に注目してください。
+  - board: whiteboard
+    steps:
+      - say: 次は、①色相に関する修飾語です。基本色名の間の色を表すとき、○みのをつけます。
+        show:
+          - type: title
+            text: ① 色相に関する修飾語
+          - type: text
+            text: 基本色名の間の色を表すとき、○みのをつけます。
+            w: 1100
+        read: 次は、1番、しきそうに関する修飾語です。基本色名の間の色を表すとき、○みのをつけます。
+      - say: 赤みの、黄みの、緑みの、青みの、紫みの。黄みの赤、緑みの青、紫みの青。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**赤みの**、**黄みの**、**緑みの**、**青みの**、**紫みの**"
+            text: "**黄みの赤**、**緑みの青**、**紫みの青**"
+  - board: whiteboard
+    steps:
+      - say: 次は、②明度・彩度、トーン、に関する修飾語です。JISでは、トーンを次の言葉で表します。
+        show:
+          - type: title
+            text: ② 明度・彩度（トーン）に関する修飾語
+          - type: text
+            text: JISでは、トーンを次の言葉で表します。
+            w: 1100
+        read: 次は、2番、めいど・さいど、トーン、に関する修飾語です。ジスでは、トーンを次の言葉で表します。
+      - say: vivid、v。JISの修飾語は、あざやかな、PCCSでの呼び方は、冴えた。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: vivid（v）
+            text: JISの修飾語：**あざやかな**　PCCSでの呼び方：冴えた
+        read: vivid、v。ジスの修飾語は、あざやかな、ピーシーシーエスでの呼び方は、冴えた。
+      - say: bright、b。JISの修飾語は、明るい、PCCSでの呼び方は、明るい。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: bright（b）
+            text: JISの修飾語：**明るい**　PCCSでの呼び方：明るい
+        read: bright、b。ジスの修飾語は、明るい、ピーシーシーエスでの呼び方は、明るい。
+      - say: strong、s。JISの修飾語は、強い、PCCSでの呼び方は、強い。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: strong（s）
+            text: JISの修飾語：**強い**　PCCSでの呼び方：強い
+        read: strong、s。ジスの修飾語は、強い、ピーシーシーエスでの呼び方は、強い。
+  - board: whiteboard
+    steps:
+      - say: deep、dp。JISの修飾語は、濃い、PCCSでの呼び方は、濃い。
+        show:
+          - type: title
+            text: ② 明度・彩度（トーン）に関する修飾語
+          - type: box
+            color: green
+            w: 1100
+            title: deep（dp）
+            text: JISの修飾語：**濃い**　PCCSでの呼び方：濃い
+        read: deep、dp。ジスの修飾語は、濃い、ピーシーシーエスでの呼び方は、濃い。
+      - say: light、lt。JISの修飾語は、うすい、PCCSでの呼び方は、浅い。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: light（lt）
+            text: JISの修飾語：**うすい**　PCCSでの呼び方：浅い
+        read: light、lt。ジスの修飾語は、うすい、ピーシーシーエスでの呼び方は、浅い。
+      - say: soft、sf。JISの修飾語は、やわらかい、PCCSでの呼び方は、柔らかい。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: soft（sf）
+            text: JISの修飾語：**やわらかい**　PCCSでの呼び方：柔らかい
+        read: soft、sf。ジスの修飾語は、やわらかい、ピーシーシーエスでの呼び方は、柔らかい。
+  - board: whiteboard
+    steps:
+      - say: dull、d。JISの修飾語は、くすんだ、PCCSでの呼び方は、鈍い。
+        show:
+          - type: title
+            text: ② 明度・彩度（トーン）に関する修飾語
+          - type: box
+            color: blue
+            w: 1100
+            title: dull（d）
+            text: JISの修飾語：**くすんだ**　PCCSでの呼び方：鈍い
+        read: dull、d。ジスの修飾語は、くすんだ、ピーシーシーエスでの呼び方は、鈍い。
+      - say: dark、dk。JISの修飾語は、暗い、PCCSでの呼び方は、暗い。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: dark（dk）
+            text: JISの修飾語：**暗い**　PCCSでの呼び方：暗い
+        read: dark、dk。ジスの修飾語は、暗い、ピーシーシーエスでの呼び方は、暗い。
+      - say: pale、p。JISの修飾語は、ごくうすい、PCCSでの呼び方は、薄い。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: pale（p）
+            text: JISの修飾語：**ごくうすい**　PCCSでの呼び方：薄い
+        read: pale、p。ジスの修飾語は、ごくうすい、ピーシーシーエスでの呼び方は、薄い。
+  - board: whiteboard
+    steps:
+      - say: lightgrayish、ltg。JISの修飾語は、明るい灰みの、PCCSでの呼び方は、明るい灰みの。
+        show:
+          - type: title
+            text: ② 明度・彩度（トーン）に関する修飾語
+          - type: box
+            color: pink
+            w: 1100
+            title: light grayish（ltg）
+            text: JISの修飾語：**明るい灰みの**　PCCSでの呼び方：明るい灰みの
+        read: lightgrayish、ltg。ジスの修飾語は、明るい灰みの、ピーシーシーエスでの呼び方は、明るい灰みの。
+      - say: grayish、g。JISの修飾語は、灰みの、PCCSでの呼び方は、灰みの。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: grayish（g）
+            text: JISの修飾語：**灰みの**　PCCSでの呼び方：灰みの
+        read: grayish、g。ジスの修飾語は、灰みの、ピーシーシーエスでの呼び方は、灰みの。
+      - say: darkgrayish、dkg。JISの修飾語は、暗い灰みの、PCCSでの呼び方は、暗い灰みの。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: dark grayish（dkg）
+            text: JISの修飾語：**暗い灰みの**　PCCSでの呼び方：暗い灰みの
+        read: darkgrayish、dkg。ジスの修飾語は、暗い灰みの、ピーシーシーエスでの呼び方は、暗い灰みの。
+  - board: whiteboard
+    steps:
+      - say: ltとpの呼び方が、JISとPCCSで違うことに注意。JISは「lt＝うすい、p＝ごくうすい」、PCCSは「lt＝浅い、p＝薄い」。
+        show:
+          - type: title
+            text: ② 明度・彩度（トーン）に関する修飾語
+          - type: text
+            text: lt と p の呼び方が、JISとPCCSで違うことに注意。JISは「lt＝うすい、p＝ごくうすい」、PCCSは「lt＝浅い、p＝薄い」。
+            w: 1100
+        read: ltとpの呼び方が、ジスとピーシーシーエスで違うことに注意。ジスは「ltイコールうすい、pイコールごくうすい」、ピーシーシーエスは「ltイコール浅い、pイコール薄い」。
+  - board: whiteboard
+    steps:
+      - say: 次は、③無彩色の修飾語です。白。最も明るい無彩色。
+        show:
+          - type: title
+            text: ③ 無彩色の修飾語
+          - type: box
+            color: yellow
+            w: 1100
+            title: 白
+            text: 最も明るい無彩色
+        read: 次は、3番、無彩色の修飾語です。白。最も明るい無彩色。
+      - say: 明るい灰色。白に近い灰色。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**明るい灰色**"
+            text: 白に近い灰色
+      - say: 灰色。中くらい。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**灰色**"
+            text: 中くらい
+  - board: whiteboard
+    steps:
+      - say: 暗い灰色。黒に近い灰色。
+        show:
+          - type: title
+            text: ③ 無彩色の修飾語（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**暗い灰色**"
+            text: 黒に近い灰色
+      - say: 黒。最も暗い無彩色。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 黒
+            text: 最も暗い無彩色
+      - say: わずかに色みを帯びた無彩色は、「赤みの灰色」「青みの白」のように、色相の修飾語をつけます。
+        show:
+          - type: text
+            text: わずかに色みを帯びた無彩色は、「赤みの灰色」「青みの白」のように、色相の修飾語をつけます。
+            w: 1100
+        read: わずかに色みを帯びた無彩色は、「赤みの灰色」「青みの白」のように、しきそうの修飾語をつけます。
+  - board: whiteboard
+    steps:
+      - say: 次は、系統色名の組み立てです。図で確認しましょう。
+        show:
+          - type: title
+            text: 系統色名の組み立て
+          - type: image
+            src: build.svg
+            at:
+              - 110
+              - 280
+            w: 1060
+      - say: 組み立ての図です。色や形、位置関係に注目してください。
+  - board: whiteboard
+    steps:
+      - say: あざやかな黄みの赤。あざやかな、トーン、と黄みの、色相、と赤、基本色名。
+        show:
+          - type: title
+            text: 系統色名の組み立て（つづき）
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**あざやかな黄みの赤**"
+            text: あざやかな（トーン）＋黄みの（色相）＋赤（基本色名）
+        read: あざやかな黄みの赤。あざやかな、トーン、と黄みの、しきそう、と赤、基本色名。
+      - say: 暗い灰みの青。暗い灰みの、トーン、と青。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**暗い灰みの青**"
+            text: 暗い灰みの（トーン）＋青
+      - say: うすい緑みの青。うすい、トーン、と緑みの、色相、と青。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**うすい緑みの青**"
+            text: うすい（トーン）＋緑みの（色相）＋青
+        read: うすい緑みの青。うすい、トーン、と緑みの、しきそう、と青。
+  - board: whiteboard
+    steps:
+      - say: ごくうすい紫。ごくうすい、トーン、と紫。
+        show:
+          - type: title
+            text: 系統色名の組み立て（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**ごくうすい紫**"
+            text: ごくうすい（トーン）＋紫
+      - say: 試験で出る問題の型、「あざやかな青みの紫は、PCCSのトーン記号と色相番号では？」のように、系統色名とPCCSの記号の対応づけ。、トーン、記号は上の表、色相、番号は第7章。
+        show:
+          - type: text
+            text: 試験で出る問題の型：「あざやかな青みの紫は、PCCSのトーン記号と色相番号では？」のように、系統色名とPCCSの記号の対応づけ。（トーン→記号は上の表、色相→番号は第7章）
+            w: 1100
+        read: 試験で出る問題の型、「あざやかな青みの紫は、ピーシーシーエスのトーン記号としきそう番号では？」のように、系統色名とピーシーシーエスの記号の対応づけ。、トーン、記号は上の表、しきそう、番号は第7章。
+  - board: whiteboard
+    steps:
+      - say: 最後に、この単元で覚えることを、もう一度確認しましょう。
+        show:
+          - type: title
+            text: まとめ
+          - type: list
+            items:
+              - ① 有彩色の基本色名：赤・黄赤・黄・黄緑・緑・青緑・青・青紫・紫・赤紫の10色。
+              - ② 無彩色の基本色名：白・灰色・黒の3色。
+              - ③ 系統色名は、（明度・彩度の修飾語）＋（色相の修飾語）＋基本色名の順で組み立てる。
+      - say: 有彩色の基本色名、赤・黄赤・黄・黄緑・緑・青緑・青・青紫・紫・赤紫の10色。無彩色の基本色名、白・灰色・黒の3色。系統色名は、明度・彩度の修飾語、と、色相の修飾語、と基本色名の順で組み立てる。これで、この単元は終わりです。
+        read: 有彩色の基本色名、赤・黄赤・黄・黄緑・緑・青緑・青・青紫・紫・赤紫の10色。無彩色の基本色名、白・灰色・黒の3色。系統色名は、めいど・さいどの修飾語、と、しきそうの修飾語、と基本色名の順で組み立てる。これで、この単元は終わりです。

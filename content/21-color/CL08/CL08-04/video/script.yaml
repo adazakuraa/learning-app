@@ -1,0 +1,303 @@
+title: 慣用色名（外来の色）
+scenes:
+  - board: whiteboard
+    steps:
+      - say: 「慣用色名（外来の色）」です。外国から入ってきた色名、外来色名、の代表的なものを、色と由来で覚えます
+        show:
+          - type: title
+            text: 慣用色名（外来の色）
+      - say: この単元で、まず覚えてほしいことは、3つです。
+      - say: 外来色名、英語・フランス語などの外国語に由来する色名。カタカナで表す。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            text: ① 外来色名：英語・フランス語などの外国語に由来する色名。カタカナで表す。
+      - say: 由来は植物・動物・鉱物・宝石・地名・人名など。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            text: ② 由来は植物・動物・鉱物・宝石・地名・人名など。
+      - say: 色相ごとに整理して、似た色名どうしの違いを押さえる。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            text: ③ 色相ごとに整理して、似た色名どうしの違いを押さえる。
+        read: しきそうごとに整理して、似た色名どうしの違いを押さえる。
+  - board: whiteboard
+    steps:
+      - say: 次は、外来色名の一覧です。図で確認しましょう。
+        show:
+          - type: title
+            text: 外来色名の一覧
+          - type: image
+            src: gai.svg
+            at:
+              - 223
+              - 140
+            w: 834
+      - say: 外来色名の図です。色や形、位置関係に注目してください。
+  - board: whiteboard
+    steps:
+      - say: 次は、赤〜ピンク系です。スカーレット。緋色。黄みのあざやかな赤。
+        show:
+          - type: title
+            text: 赤〜ピンク系
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**スカーレット**"
+            text: 緋色。**黄みのあざやかな赤**
+        read: 次は、赤からピンク系です。スカーレット。緋色。黄みのあざやかな赤。
+      - say: カーマイン。洋紅色。コチニール、虫、の染料。やや紫みの濃い赤。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**カーマイン**"
+            text: 洋紅色。コチニール（虫）の染料。**やや紫みの濃い赤**
+      - say: バーミリオン。朱色。水銀系の顔料。黄みのあざやかな赤。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**バーミリオン**"
+            text: 朱色。水銀系の顔料。**黄みのあざやかな赤**
+  - board: whiteboard
+    steps:
+      - say: ローズ。バラの花の色。あざやかな紫みの赤。
+        show:
+          - type: title
+            text: 赤〜ピンク系（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**ローズ**"
+            text: バラの花の色。**あざやかな紫みの赤**
+      - say: ワインレッド。ワインの色。暗い紫みの赤。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**ワインレッド**"
+            text: ワインの色。**暗い紫みの赤**
+      - say: ボルドー。フランスのボルドー地方のワイン。暗い赤紫。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**ボルドー**"
+            text: フランスのボルドー地方のワイン。**暗い赤紫**
+  - board: whiteboard
+    steps:
+      - say: コーラルピンク。珊瑚の色。やわらかい黄みの赤。
+        show:
+          - type: title
+            text: 赤〜ピンク系（つづき）
+          - type: box
+            color: blue
+            w: 1100
+            title: "**コーラルピンク**"
+            text: 珊瑚の色。**やわらかい黄みの赤**
+      - say: サーモンピンク。鮭の身の色。うすい黄みの赤。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**サーモンピンク**"
+            text: 鮭の身の色。**うすい黄みの赤**
+      - say: ベビーピンク。赤ちゃんの肌のような、ごくうすいピンク。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**ベビーピンク**"
+            text: 赤ちゃんの肌のような、**ごくうすいピンク**
+  - board: whiteboard
+    steps:
+      - say: 次は、橙〜黄・茶系です。マリーゴールド。花の名前。あざやかな黄みの橙。
+        show:
+          - type: title
+            text: 橙〜黄・茶系
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**マリーゴールド**"
+            text: 花の名前。**あざやかな黄みの橙**
+        read: 次は、橙から黄・茶系です。マリーゴールド。花の名前。あざやかな黄みの橙。
+      - say: レモンイエロー。レモンの果実。緑みのあざやかな黄。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**レモンイエロー**"
+            text: レモンの果実。**緑みのあざやかな黄**
+      - say: クリームイエロー。クリームのような、うすい黄。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**クリームイエロー**"
+            text: クリームのような、**うすい黄**
+  - board: whiteboard
+    steps:
+      - say: ベージュ。染めていない羊毛の色。うすい黄みの茶、淡褐色。
+        show:
+          - type: title
+            text: 橙〜黄・茶系（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**ベージュ**"
+            text: 染めていない羊毛の色。**うすい黄みの茶（淡褐色）**
+  - board: whiteboard
+    steps:
+      - say: 次は、緑系です。カーキー。ヒンディー語「土ぼこり」。くすんだ黄みの茶、黄褐色。
+        show:
+          - type: title
+            text: 緑系
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**カーキー**"
+            text: ヒンディー語「土ぼこり」。**くすんだ黄みの茶（黄褐色）**
+      - say: オリーブ。オリーブの実。暗い黄緑。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**オリーブ**"
+            text: オリーブの実。**暗い黄緑**
+      - say: モスグリーン。苔、moss、の色。くすんだ黄みの緑。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**モスグリーン**"
+            text: 苔（moss）の色。**くすんだ黄みの緑**
+  - board: whiteboard
+    steps:
+      - say: エメラルドグリーン。宝石エメラルド。あざやかな青みの緑。
+        show:
+          - type: title
+            text: 緑系（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**エメラルドグリーン**"
+            text: 宝石エメラルド。**あざやかな青みの緑**
+      - say: ビリジアン。ラテン語「緑」。濃い青みの緑、顔料。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**ビリジアン**"
+            text: ラテン語「緑」。**濃い青みの緑**（顔料）
+  - board: whiteboard
+    steps:
+      - say: 次は、青〜紫系です。ターコイズブルー。トルコ石、ターコイズ。緑みのあざやかな青。
+        show:
+          - type: title
+            text: 青〜紫系
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**ターコイズブルー**"
+            text: トルコ石（ターコイズ）。**緑みのあざやかな青**
+        read: 次は、青から紫系です。ターコイズブルー。トルコ石、ターコイズ。緑みのあざやかな青。
+      - say: セルリアンブルー。空、ラテン語caeruleus。あざやかな緑みの青。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**セルリアンブルー**"
+            text: 空（ラテン語 caeruleus）。**あざやかな緑みの青**
+      - say: コバルトブルー。コバルトの顔料。あざやかな青。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**コバルトブルー**"
+            text: コバルトの顔料。**あざやかな青**
+  - board: whiteboard
+    steps:
+      - say: ウルトラマリンブルー。ラピスラズリ、群青。あざやかな紫みの青。
+        show:
+          - type: title
+            text: 青〜紫系（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**ウルトラマリンブルー**"
+            text: ラピスラズリ（群青）。**あざやかな紫みの青**
+      - say: ネービーブルー。海軍の制服。暗い青、紺。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**ネービーブルー**"
+            text: 海軍の制服。**暗い青（紺）**
+      - say: ラベンダー。ラベンダーの花。うすい青みの紫。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**ラベンダー**"
+            text: ラベンダーの花。**うすい青みの紫**
+  - board: whiteboard
+    steps:
+      - say: モーブ。初めて作られた合成染料、1856年、パーキン。あざやかな紫みの赤紫。
+        show:
+          - type: title
+            text: 青〜紫系（つづき）
+          - type: box
+            color: blue
+            w: 1100
+            title: "**モーブ**"
+            text: 初めて作られた合成染料（1856年、パーキン）。**あざやかな紫みの赤紫**
+      - say: バイオレット。スミレの花。あざやかな紫。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**バイオレット**"
+            text: スミレの花。**あざやかな紫**
+      - say: マゼンタ。染料の名前。あざやかな赤紫、色料の三原色のM。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**マゼンタ**"
+            text: 染料の名前。**あざやかな赤紫**（色料の三原色のM）
+  - board: whiteboard
+    steps:
+      - say: チャコールグレー。木炭、チャコール。暗い灰色、青みを帯びることも。
+        show:
+          - type: title
+            text: 青〜紫系（つづき）
+          - type: box
+            color: pink
+            w: 1100
+            title: "**チャコールグレー**"
+            text: 木炭（チャコール）。**暗い灰色（青みを帯びることも）**
+      - say: 外来色名は、日本の和色名と同じ色を指すことも多いです。たとえば、スカーレット＝緋色、バーミリオン＝朱色、ネービーブルー＝紺色、ウルトラマリンブルー＝群青色。
+        show:
+          - type: text
+            text: 外来色名は、日本の和色名と同じ色を指すことも多いです。たとえば、スカーレット＝緋色、バーミリオン＝朱色、ネービーブルー＝紺色、ウルトラマリンブルー＝群青色。
+            w: 1100
+        read: 外来色名は、日本の和色名と同じ色を指すことも多いです。たとえば、スカーレットイコール緋色、バーミリオンイコール朱色、ネービーブルーイコール紺色、ウルトラマリンブルーイコール群青色。
+  - board: whiteboard
+    steps:
+      - say: 最後に、この単元で覚えることを、もう一度確認しましょう。
+        show:
+          - type: title
+            text: まとめ
+          - type: list
+            items:
+              - ① 外来色名：英語・フランス語などの外国語に由来する色名。カタカナで表す。
+              - ② 由来は植物・動物・鉱物・宝石・地名・人名など。
+              - ③ 色相ごとに整理して、似た色名どうしの違いを押さえる。
+      - say: 外来色名、英語・フランス語などの外国語に由来する色名。カタカナで表す。由来は植物・動物・鉱物・宝石・地名・人名など。色相ごとに整理して、似た色名どうしの違いを押さえる。これで、この単元は終わりです。
+        read: 外来色名、英語・フランス語などの外国語に由来する色名。カタカナで表す。由来は植物・動物・鉱物・宝石・地名・人名など。しきそうごとに整理して、似た色名どうしの違いを押さえる。これで、この単元は終わりです。

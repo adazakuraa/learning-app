@@ -10,6 +10,7 @@ const read = (s) => reading(plain(s).replace(/NISA/g, 'ニーサ').replace(/iDeC
 const step = (say, show = [], extra = {}) => { const s = { say: plain(say) }; const r = read(say); if (r !== s.say) s.read = r; if (show.length) s.show = show; return { ...s, ...extra }; };
 
 for (const S of SUBJECTS) {
+  if (process.env.ONLY && S.dir !== process.env.ONLY) continue;
   const sdir = path.join('content', S.dir);
   const subj = YAML.parse(fs.readFileSync(path.join(sdir, 'subject.yaml'), 'utf8'));
   const chapters = fs.readdirSync(sdir).filter((d) => d !== S.code && fs.existsSync(path.join(sdir, d, 'chapter.yaml')))

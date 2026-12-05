@@ -1,0 +1,234 @@
+title: PCCSの色記号の読み方と書き方
+scenes:
+  - board: whiteboard
+    steps:
+      - say: 「PCCSの色記号の読み方と書き方」です。v2・lt8などのトーン記号と色相番号の組み合わせ、色名から記号を書く練習をします
+        show:
+          - type: title
+            text: PCCSの色記号の読み方と書き方
+        read: 「ピーシーシーエスの色記号の読み方と書き方」です。v2・lt8などのトーン記号としきそう番号の組み合わせ、色名から記号を書く練習をします
+      - say: この単元で、まず覚えてほしいことは、3つです。
+      - say: 色はトーン記号と色相番号で表す。例、v2＝ビビッドトーンの赤。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            text: ① 色はトーン記号＋色相番号で表す。例：v2＝ビビッドトーンの赤。
+        read: 色はトーン記号としきそう番号で表す。例、v2イコールビビッドトーンの赤。
+      - say: 色名のとき、トーン名と色相名、例、ビビッドな赤。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            text: ② 色名のとき：トーン名＋色相名（例：ビビッドな赤）。
+        read: 色名のとき、トーン名としきそう名、例、ビビッドな赤。
+      - say: 無彩色はW・ltGy・mGy・dkGy・Bkなど。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            text: ③ 無彩色はW・ltGy・mGy・dkGy・Bkなど。
+  - board: whiteboard
+    steps:
+      - say: 次は、記号の読み方です。図で確認しましょう。
+        show:
+          - type: title
+            text: 記号の読み方
+          - type: image
+            src: code.svg
+            at:
+              - 110
+              - 268
+            w: 1060
+      - say: 記号の例の図です。色や形、位置関係に注目してください。
+  - board: whiteboard
+    steps:
+      - say: v2。読み方は、ブイ2、色は、ビビッドトーンの赤、鮮やかな赤。
+        show:
+          - type: title
+            text: 記号の読み方（つづき）
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**v2**"
+            text: 読み方：ブイ2　色：ビビッドトーンの赤（**鮮やかな赤**）
+      - say: v8。読み方は、ブイ8、色は、ビビッドトーンの黄、鮮やかな黄。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**v8**"
+            text: 読み方：ブイ8　色：ビビッドトーンの黄（**鮮やかな黄**）
+      - say: lt8。読み方は、エルティー8、色は、ライトトーンの黄、浅い黄。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**lt8**"
+            text: 読み方：エルティー8　色：ライトトーンの黄（**浅い黄**）
+  - board: whiteboard
+    steps:
+      - say: p12。読み方は、ピー12、色は、ペールトーンの緑、薄い緑。
+        show:
+          - type: title
+            text: 記号の読み方（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**p12**"
+            text: 読み方：ピー12　色：ペールトーンの緑（**薄い緑**）
+      - say: dk18。読み方は、ディーケー18、色は、ダークトーンの青、暗い青。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**dk18**"
+            text: 読み方：ディーケー18　色：ダークトーンの青（**暗い青**）
+      - say: d4。読み方は、ディー4、色は、ダルトーンの赤みの橙、くすんだ橙。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**d4**"
+            text: 読み方：ディー4　色：ダルトーンの赤みの橙（**くすんだ橙**）
+  - board: whiteboard
+    steps:
+      - say: ltg16。読み方は、エルティージー16、色は、ライトグレイッシュトーンの緑みの青。
+        show:
+          - type: title
+            text: 記号の読み方（つづき）
+          - type: box
+            color: blue
+            w: 1100
+            title: "**ltg16**"
+            text: 読み方：エルティージー16　色：ライトグレイッシュトーンの緑みの青
+      - say: dkg20。読み方は、ディーケージー20、色は、ダークグレイッシュトーンの青紫。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**dkg20**"
+            text: 読み方：ディーケージー20　色：ダークグレイッシュトーンの青紫
+  - board: whiteboard
+    steps:
+      - say: 次は、練習、色名から記号へです。鮮やかな青、ビビッドな青。v18。
+        show:
+          - type: title
+            text: 練習：色名から記号へ
+          - type: box
+            color: yellow
+            w: 1100
+            title: 鮮やかな青（ビビッドな青）
+            text: "**v18**"
+      - say: 薄い紫、ペールな紫。p22。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: 薄い紫（ペールな紫）
+            text: "**p22**"
+      - say: 暗い黄緑、ダークな黄緑。dk10。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: 暗い黄緑（ダークな黄緑）
+            text: "**dk10**"
+  - board: whiteboard
+    steps:
+      - say: 明るい黄、ブライトな黄。b8。
+        show:
+          - type: title
+            text: 練習：色名から記号へ（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: 明るい黄（ブライトな黄）
+            text: "**b8**"
+      - say: 灰みの青緑、グレイッシュな青緑。g14。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 灰みの青緑（グレイッシュな青緑）
+            text: "**g14**"
+  - board: whiteboard
+    steps:
+      - say: 次は、練習、記号から色の印象へです。v2。考え方は、鮮やか×赤、印象は、情熱的、強い、目立つ。
+        show:
+          - type: title
+            text: 練習：記号から色の印象へ
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**v2**"
+            text: 考え方：鮮やか × 赤　印象：情熱的、強い、目立つ
+        read: 次は、練習、記号から色の印象へです。v2。考え方は、鮮やかかける赤、印象は、情熱的、強い、目立つ。
+      - say: p4。考え方は、薄い×橙〜赤、印象は、やさしい、かわいい、ピーチ系。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**p4**"
+            text: 考え方：薄い × 橙〜赤　印象：やさしい、かわいい（ピーチ系）
+        read: p4。考え方は、薄いかける橙から赤、印象は、やさしい、かわいい、ピーチ系。
+      - say: dk14。考え方は、暗い×青緑、印象は、重厚、落ち着き。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**dk14**"
+            text: 考え方：暗い × 青緑　印象：重厚、落ち着き
+        read: dk14。考え方は、暗いかける青緑、印象は、重厚、落ち着き。
+  - board: whiteboard
+    steps:
+      - say: sf10。考え方は、柔らかい×黄緑、印象は、おだやか、ナチュラル。
+        show:
+          - type: title
+            text: 練習：記号から色の印象へ（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**sf10**"
+            text: 考え方：柔らかい × 黄緑　印象：おだやか、ナチュラル
+        read: sf10。考え方は、柔らかいかける黄緑、印象は、おだやか、ナチュラル。
+  - board: whiteboard
+    steps:
+      - say: 次は、記号の書き方の注意です。トーン記号は小文字、v、b、s、dp、lt、sf、d、dk、p、ltg、g、dkg。色相番号は、数字で続けて書く。、v2、dk18。純色、v、は、トーン記号のなかで最も彩度が高い。
+        show:
+          - type: title
+            text: 記号の書き方の注意
+          - type: list
+            items:
+              - "**トーン記号**は**小文字**（v、b、s、dp、lt、sf、d、dk、p、ltg、g、dkg）。"
+              - "**色相番号**は、**数字**で続けて書く。（v2、dk18）"
+              - "**純色（v）**は、トーン記号のなかで**最も彩度が高い**。"
+        read: 次は、記号の書き方の注意です。トーン記号は小文字、v、b、s、dp、lt、sf、d、dk、p、ltg、g、dkg。しきそう番号は、数字で続けて書く。、v2、dk18。純色、v、は、トーン記号のなかで最もさいどが高い。
+      - say: 無彩色にはトーン記号をつけない。
+        show:
+          - type: list
+            items:
+              - 無彩色には**トーン記号をつけない**。
+  - board: whiteboard
+    steps:
+      - say: 試験では、「色名、記号」「記号、色名」の両方が出ます。トーン記号12個と色相の主要番号、2・8・12・18、から練習を始めましょう。
+        show:
+          - type: title
+            text: 記号の書き方の注意（つづき）
+          - type: text
+            text: 試験では、「色名→記号」「記号→色名」の両方が出ます。トーン記号12個＋色相の主要番号（2・8・12・18）から練習を始めましょう。
+            w: 1100
+        read: 試験では、「色名、記号」「記号、色名」の両方が出ます。トーン記号12個としきそうの主要番号、2・8・12・18、から練習を始めましょう。
+  - board: whiteboard
+    steps:
+      - say: 最後に、この単元で覚えることを、もう一度確認しましょう。
+        show:
+          - type: title
+            text: まとめ
+          - type: list
+            items:
+              - ① 色はトーン記号＋色相番号で表す。例：v2＝ビビッドトーンの赤。
+              - ② 色名のとき：トーン名＋色相名（例：ビビッドな赤）。
+              - ③ 無彩色はW・ltGy・mGy・dkGy・Bkなど。
+      - say: 色はトーン記号と色相番号で表す。例、v2＝ビビッドトーンの赤。色名のとき、トーン名と色相名、例、ビビッドな赤。無彩色はW・ltGy・mGy・dkGy・Bkなど。これで、この単元は終わりです。
+        read: 色はトーン記号としきそう番号で表す。例、v2イコールビビッドトーンの赤。色名のとき、トーン名としきそう名、例、ビビッドな赤。無彩色はW・ltGy・mGy・dkGy・Bkなど。これで、この単元は終わりです。
