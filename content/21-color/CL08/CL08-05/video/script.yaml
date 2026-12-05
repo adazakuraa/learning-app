@@ -1,0 +1,318 @@
+title: 色名と色の対応づけ
+scenes:
+  - board: whiteboard
+    steps:
+      - say: 「色名と色の対応づけ」です。紛らわしい色名の違いと、色名から色をイメージする練習をします
+        show:
+          - type: title
+            text: 色名と色の対応づけ
+      - say: この単元で、まず覚えてほしいことは、3つです。
+      - say: 色名は、色相、何色か、トーン、明るさ・鮮やかさ、の順に考えると、色をイメージしやすい。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            text: ① 色名は、色相（何色か）→ トーン（明るさ・鮮やかさ）の順に考えると、色をイメージしやすい。
+        read: 色名は、しきそう、何色か、トーン、明るさ・鮮やかさ、の順に考えると、色をイメージしやすい。
+      - say: 紛らわしい色名は、グループで比べて違いを覚える。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            text: ② 紛らわしい色名は、グループで比べて違いを覚える。
+      - say: 和色名と外来色名は、同じ色を指すものを対にして覚える。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            text: ③ 和色名と外来色名は、同じ色を指すものを対にして覚える。
+  - board: whiteboard
+    steps:
+      - say: 次は、和色名と外来色名の対応です。図で確認しましょう。
+        show:
+          - type: title
+            text: 和色名と外来色名の対応
+          - type: image
+            src: pair.svg
+            at:
+              - 251
+              - 140
+            w: 778
+      - say: 対応の図です。色や形、位置関係に注目してください。
+  - board: whiteboard
+    steps:
+      - say: 緋色・朱色。スカーレット、バーミリオン。
+        show:
+          - type: title
+            text: 和色名と外来色名の対応（つづき）
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**緋色**・朱色"
+            text: "**スカーレット**／**バーミリオン**"
+      - say: 紅。カーマイン、洋紅。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**紅**"
+            text: "**カーマイン**（洋紅）"
+      - say: 桜色・鴇色。ベビーピンク、ローズピンク。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**桜色**・鴇色"
+            text: "**ベビーピンク**／**ローズピンク**"
+  - board: whiteboard
+    steps:
+      - say: 鶯色。オリーブ。
+        show:
+          - type: title
+            text: 和色名と外来色名の対応（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**鶯色**"
+            text: "**オリーブ**"
+      - say: 常磐色。ビリジアン、エバーグリーン。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**常磐色**"
+            text: "**ビリジアン**／**エバーグリーン**"
+      - say: 浅葱色。ターコイズブルー、近い。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**浅葱色**"
+            text: "**ターコイズブルー**（近い）"
+  - board: whiteboard
+    steps:
+      - say: 群青色。ウルトラマリンブルー。
+        show:
+          - type: title
+            text: 和色名と外来色名の対応（つづき）
+          - type: box
+            color: blue
+            w: 1100
+            title: "**群青色**"
+            text: "**ウルトラマリンブルー**"
+      - say: 紺色。ネービーブルー。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**紺色**"
+            text: "**ネービーブルー**"
+      - say: 藤色。ラベンダー。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**藤色**"
+            text: "**ラベンダー**"
+  - board: whiteboard
+    steps:
+      - say: 利休鼠。グレー、緑みの灰色。
+        show:
+          - type: title
+            text: 和色名と外来色名の対応（つづき）
+          - type: box
+            color: pink
+            w: 1100
+            title: "**利休鼠**"
+            text: "**グレー（緑みの灰色）**"
+        read: 利休ねずみ。グレー、緑みの灰色。
+  - board: whiteboard
+    steps:
+      - say: 次は、赤系です。朱色、バーミリオン。黄みのあざやかな赤、赤橙。朱肉・鳥居。
+        show:
+          - type: title
+            text: 赤系
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**朱色／バーミリオン**"
+            text: "**黄みのあざやかな赤**（赤橙）。朱肉・鳥居"
+      - say: 紅、カーマイン。やや紫みの深い赤。紅花、コチニール。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**紅／カーマイン**"
+            text: "**やや紫みの深い赤**。紅花、コチニール"
+      - say: 茜色。暗く、紫みの赤。茜草。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**茜色**"
+            text: "**暗く、紫みの赤**。茜草"
+  - board: whiteboard
+    steps:
+      - say: 臙脂。暗い赤。紫みの暗い赤。
+        show:
+          - type: title
+            text: 赤系（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**臙脂**"
+            text: "**暗い赤**。紫みの暗い赤"
+        read: えんじ。暗い赤。紫みの暗い赤。
+  - board: whiteboard
+    steps:
+      - say: 次は、青系です。浅葱色。うすい緑みの青。
+        show:
+          - type: title
+            text: 青系
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**浅葱色**"
+            text: "**うすい緑みの青**"
+      - say: 縹色。明るい、うすい、青。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**縹色**"
+            text: "**明るい（うすい）青**"
+      - say: 藍色。深い青。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**藍色**"
+            text: "**深い青**"
+  - board: whiteboard
+    steps:
+      - say: 紺色。暗い青、藍をさらに濃く。
+        show:
+          - type: title
+            text: 青系（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**紺色**"
+            text: "**暗い青**（藍をさらに濃く）"
+      - say: 群青色。鮮やかな紫みの青、鉱物の顔料。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**群青色**"
+            text: "**鮮やかな紫みの青**（鉱物の顔料）"
+  - board: whiteboard
+    steps:
+      - say: 次は、緑系です。萌黄色・若草色。明るい黄緑、若い芽や草。
+        show:
+          - type: title
+            text: 緑系
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**萌黄色・若草色**"
+            text: "**明るい黄緑**（若い芽や草）"
+        read: 次は、緑系です。もえぎ色・若草色。明るい黄緑、若い芽や草。
+      - say: 鶯色。くすんだ黄緑、オリーブ系。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**鶯色**"
+            text: "**くすんだ黄緑（オリーブ系）**"
+      - say: 常磐色。濃い緑、常緑樹。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**常磐色**"
+            text: "**濃い緑**（常緑樹）"
+  - board: whiteboard
+    steps:
+      - say: 次は、茶系です。鳶色。暗い赤みの茶。
+        show:
+          - type: title
+            text: 茶系
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**鳶色**"
+            text: "**暗い赤みの茶**"
+        read: 次は、茶系です。とびいろ。暗い赤みの茶。
+      - say: ベージュ。うすい黄みの茶、羊毛の自然色。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**ベージュ**"
+            text: "**うすい黄みの茶**（羊毛の自然色）"
+      - say: カーキー。くすんだ黄褐色。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**カーキー**"
+            text: "**くすんだ黄褐色**"
+  - board: whiteboard
+    steps:
+      - say: 次は、色名の推測のコツです。名前に「みの」がつく。ほかの色の方向に偏っている、黄みの赤＝橙寄りの赤。
+        show:
+          - type: title
+            text: 色名の推測のコツ
+          - type: box
+            color: yellow
+            w: 1100
+            title: 名前に**「みの」**がつく
+            text: ほかの色の方向に偏っている（黄みの赤＝橙寄りの赤）
+        read: 次は、色名の推測のコツです。名前に「みの」がつく。ほかの色の方向に偏っている、黄みの赤イコール橙寄りの赤。
+      - say: 名前が花・植物由来。花の色を思い浮かべる、藤色＝うすい青紫、桜色＝うすいピンク。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: 名前が**花・植物**由来
+            text: 花の色を思い浮かべる（藤色＝うすい青紫、桜色＝うすいピンク）
+        read: 名前が花・植物由来。花の色を思い浮かべる、藤色イコールうすい青紫、桜色イコールうすいピンク。
+      - say: 名前が宝石・顔料由来。あざやかで、純度が高い色が多い、エメラルド、群青。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: 名前が**宝石・顔料**由来
+            text: あざやかで、純度が高い色が多い（エメラルド、群青）
+  - board: whiteboard
+    steps:
+      - say: 名前が動物由来。くすんだ、落ち着いた色が多い、鼠、鶯、鳶。
+        show:
+          - type: title
+            text: 色名の推測のコツ（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: 名前が**動物**由来
+            text: "**くすんだ、落ち着いた**色が多い（鼠、鶯、鳶）"
+        read: 名前が動物由来。くすんだ、落ち着いた色が多い、ねずみ、鶯、鳶。
+      - say: 色名から色の見た目をイメージして、PCCSのトーンと色相に変換する練習が、試験対策になります。
+        show:
+          - type: text
+            text: 色名から色の見た目をイメージして、PCCSのトーンと色相に変換する練習が、試験対策になります。
+            w: 1100
+        read: 色名から色の見た目をイメージして、ピーシーシーエスのトーンとしきそうに変換する練習が、試験対策になります。
+  - board: whiteboard
+    steps:
+      - say: 最後に、この単元で覚えることを、もう一度確認しましょう。
+        show:
+          - type: title
+            text: まとめ
+          - type: list
+            items:
+              - ① 色名は、色相（何色か）→ トーン（明るさ・鮮やかさ）の順に考えると、色をイメージしやすい。
+              - ② 紛らわしい色名は、グループで比べて違いを覚える。
+              - ③ 和色名と外来色名は、同じ色を指すものを対にして覚える。
+      - say: 色名は、色相、何色か、トーン、明るさ・鮮やかさ、の順に考えると、色をイメージしやすい。紛らわしい色名は、グループで比べて違いを覚える。和色名と外来色名は、同じ色を指すものを対にして覚える。これで、この単元は終わりです。
+        read: 色名は、しきそう、何色か、トーン、明るさ・鮮やかさ、の順に考えると、色をイメージしやすい。紛らわしい色名は、グループで比べて違いを覚える。和色名と外来色名は、同じ色を指すものを対にして覚える。これで、この単元は終わりです。

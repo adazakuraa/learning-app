@@ -1,0 +1,216 @@
+title: 12トーンと記号
+scenes:
+  - board: whiteboard
+    steps:
+      - say: 「12トーンと記号」です。PCCSの12種類のトーンの名前・記号と、トーンの分類を学びます
+        show:
+          - type: title
+            text: 12トーンと記号
+        read: 「12トーンと記号」です。ピーシーシーエスの12種類のトーンの名前・記号と、トーンの分類を学びます
+      - say: この単元で、まず覚えてほしいことは、3つです。
+      - say: トーンは12種類。記号と名前を覚える。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            text: ① トーンは12種類。記号と名前を覚える。
+      - say: 記号、v・b・s・dp・lt・sf・d・dk・p・ltg・g・dkg。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            text: ② 記号：v・b・s・dp・lt・sf・d・dk・p・ltg・g・dkg。
+      - say: 分類、純色、v、明清色、b・lt・p、暗清色、dp・dk、中間色、s・sf・d・ltg・g・dkg、目安。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            text: ③ 分類：純色（v）、明清色（b・lt・p）、暗清色（dp・dk）、中間色（s・sf・d・ltg・g・dkg）（目安）。
+  - board: whiteboard
+    steps:
+      - say: 次は、12トーンの一覧です。図で確認しましょう。
+        show:
+          - type: title
+            text: 12トーンの一覧
+          - type: image
+            src: tones.svg
+            at:
+              - 289
+              - 140
+            w: 703
+      - say: 12トーンの図です。色や形、位置関係に注目してください。
+  - board: whiteboard
+    steps:
+      - say: v。名前は、ビビッド、vivid、意味は、冴えた、分類は、純色。
+        show:
+          - type: title
+            text: 12トーンの一覧（つづき）
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**v**"
+            text: 名前：ビビッド（vivid）　意味：冴えた　分類：純色
+      - say: b。名前は、ブライト、bright、意味は、明るい、分類は、明清色。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**b**"
+            text: 名前：ブライト（bright）　意味：明るい　分類：明清色
+      - say: s。名前は、ストロング、strong、意味は、強い、分類は、中間色寄り。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**s**"
+            text: 名前：ストロング（strong）　意味：強い　分類：中間色寄り
+  - board: whiteboard
+    steps:
+      - say: dp。名前は、ディープ、deep、意味は、濃い、分類は、暗清色。
+        show:
+          - type: title
+            text: 12トーンの一覧（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**dp**"
+            text: 名前：ディープ（deep）　意味：濃い　分類：暗清色
+      - say: lt。名前は、ライト、light、意味は、浅い、分類は、明清色。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**lt**"
+            text: 名前：ライト（light）　意味：浅い　分類：明清色
+      - say: sf。名前は、ソフト、soft、意味は、柔らかい、分類は、中間色。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**sf**"
+            text: 名前：ソフト（soft）　意味：柔らかい　分類：中間色
+  - board: whiteboard
+    steps:
+      - say: d。名前は、ダル、dull、意味は、鈍い、分類は、中間色。
+        show:
+          - type: title
+            text: 12トーンの一覧（つづき）
+          - type: box
+            color: blue
+            w: 1100
+            title: "**d**"
+            text: 名前：ダル（dull）　意味：鈍い　分類：中間色
+      - say: dk。名前は、ダーク、dark、意味は、暗い、分類は、暗清色。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**dk**"
+            text: 名前：ダーク（dark）　意味：暗い　分類：暗清色
+      - say: p。名前は、ペール、pale、意味は、薄い、分類は、明清色。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**p**"
+            text: 名前：ペール（pale）　意味：薄い　分類：明清色
+  - board: whiteboard
+    steps:
+      - say: ltg。名前は、ライトグレイッシュ、lightgrayish、意味は、明るい灰みの、分類は、中間色。
+        show:
+          - type: title
+            text: 12トーンの一覧（つづき）
+          - type: box
+            color: pink
+            w: 1100
+            title: "**ltg**"
+            text: 名前：ライトグレイッシュ（light grayish）　意味：明るい灰みの　分類：中間色
+      - say: g。名前は、グレイッシュ、grayish、意味は、灰みの、分類は、中間色。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**g**"
+            text: 名前：グレイッシュ（grayish）　意味：灰みの　分類：中間色
+      - say: dkg。名前は、ダークグレイッシュ、darkgrayish、意味は、暗い灰みの、分類は、中間色。
+        show:
+          - type: box
+            color: green
+            w: 1100
+            title: "**dkg**"
+            text: 名前：ダークグレイッシュ（dark grayish）　意味：暗い灰みの　分類：中間色
+  - board: whiteboard
+    steps:
+      - say: 記号の覚え方、lt＝light、dp＝deep、dk＝dark、g＝grayish、ltg、dkg＝light、darkとgrayish。sf＝soft、d＝dull。
+        show:
+          - type: title
+            text: 12トーンの一覧（つづき）
+          - type: text
+            text: 記号の覚え方：lt＝light、dp＝deep、dk＝dark、g＝grayish、ltg／dkg＝light／dark＋grayish。sf＝soft、d＝dull。
+            w: 1100
+        read: 記号の覚え方、ltイコールlight、dpイコールdeep、dkイコールdark、gイコールgrayish、ltg、dkgイコールlight、darkとgrayish。sfイコールsoft、dイコールdull。
+  - board: whiteboard
+    steps:
+      - say: 次は、トーンの分類です。純色。トーンは、v、つくり方（イメージ）は、色相の最も鮮やかな色。
+        show:
+          - type: title
+            text: トーンの分類
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**純色**"
+            text: トーン：**v**　つくり方（イメージ）：色相の最も鮮やかな色
+        read: 次は、トーンの分類です。純色。トーンは、v、つくり方（イメージ）は、しきそうの最も鮮やかな色。
+      - say: 明清色。トーンは、b・lt・p、つくり方（イメージ）は、純色に白を加えた方向。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**明清色**"
+            text: トーン：**b・lt・p**　つくり方（イメージ）：純色に**白**を加えた方向
+      - say: 暗清色。トーンは、dp・dk、つくり方（イメージ）は、純色に黒を加えた方向。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**暗清色**"
+            text: トーン：**dp・dk**　つくり方（イメージ）：純色に**黒**を加えた方向
+  - board: whiteboard
+    steps:
+      - say: 中間色、濁色。トーンは、s・sf・d・ltg・g・dkg、つくり方（イメージ）は、純色に灰色を加えた方向。
+        show:
+          - type: title
+            text: トーンの分類（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**中間色**（濁色）"
+            text: トーン：**s・sf・d・ltg・g・dkg**　つくり方（イメージ）：純色に**灰色**を加えた方向
+      - say: 清色は、純色に白や黒だけを混ぜた、澄んだ色の仲間、明清色と暗清色。中間色は、灰色が混ざり、くすんだ、落ち着いた色。
+        show:
+          - type: list
+            items:
+              - "**清色**は、**純色に白や黒だけ**を混ぜた、**澄んだ**色の仲間（明清色と暗清色）。"
+              - "**中間色**は、**灰色**が混ざり、**くすんだ、落ち着いた**色。"
+  - board: whiteboard
+    steps:
+      - say: 次は、無彩色のトーンです。無彩色は、色相がないのでトーンではなく、W、白、・ltGy、明るい灰、・mGy、中位の灰、・dkGy、暗い灰、・Bk、黒、などで表します。>トーンの縦の並びは明度、横の並びは彩度。トーンの位置関係を頭の中に描けるようにしましょう。
+        show:
+          - type: title
+            text: 無彩色のトーン
+          - type: text
+            text: 無彩色は、色相がないのでトーンではなく、W（白）・ltGy（明るい灰）・mGy（中位の灰）・dkGy（暗い灰）・Bk（黒）などで表します。 > トーンの縦の並びは明度、横の並びは彩度。トーンの位置関係を頭の中に描けるようにしましょう。
+            w: 1100
+        read: 次は、無彩色のトーンです。無彩色は、しきそうがないのでトーンではなく、W、白、・ltGy、明るい灰、・mGy、中位の灰、・dkGy、暗い灰、・Bk、黒、などで表します。>トーンの縦の並びはめいど、横の並びはさいど。トーンの位置関係を頭の中に描けるようにしましょう。
+  - board: whiteboard
+    steps:
+      - say: 最後に、この単元で覚えることを、もう一度確認しましょう。
+        show:
+          - type: title
+            text: まとめ
+          - type: list
+            items:
+              - ① トーンは12種類。記号と名前を覚える。
+              - ② 記号：v・b・s・dp・lt・sf・d・dk・p・ltg・g・dkg。
+              - ③ 分類：純色（v）、明清色（b・lt・p）、暗清色（dp・dk）、中間色（s・sf・d・ltg・g・dkg）（目安）。
+      - say: トーンは12種類。記号と名前を覚える。記号、v・b・s・dp・lt・sf・d・dk・p・ltg・g・dkg。分類、純色、v、明清色、b・lt・p、暗清色、dp・dk、中間色、s・sf・d・ltg・g・dkg、目安。これで、この単元は終わりです。

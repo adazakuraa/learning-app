@@ -1,0 +1,218 @@
+title: 流行色とトレンドカラー
+scenes:
+  - board: whiteboard
+    steps:
+      - say: 「流行色とトレンドカラー」です。流行色、トレンドカラー、がどう決まり、どう広がるのかを学びます
+        show:
+          - type: title
+            text: 流行色とトレンドカラー
+      - say: この単元で、まず覚えてほしいことは、3つです。
+      - say: 流行色、その時期に広く好まれる色。時代の雰囲気を映す。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            text: ① 流行色：その時期に広く好まれる色。時代の雰囲気を映す。
+      - say: 国際的な流行色は、国際流行色委員会、インターカラー、が、約2年前に決める。、年2回、春夏と秋冬。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            text: ② 国際的な流行色は、国際流行色委員会（インターカラー）が、約2年前に決める。（年2回、春夏と秋冬）
+      - say: 日本では、一般財団法人日本流行色協会、JAFCA、が、国内の流行色、JAFCAカラーなど、を発表している。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            text: ③ 日本では、一般財団法人日本流行色協会（JAFCA）が、国内の流行色（JAFCAカラーなど）を発表している。
+        read: 日本では、一般財団法人日本流行色協会、ジャフカ、が、国内の流行色、ジャフカカラーなど、を発表している。
+  - board: whiteboard
+    steps:
+      - say: 次は、流行色が決まる流れです。図で確認しましょう。
+        show:
+          - type: title
+            text: 流行色が決まる流れ
+          - type: image
+            src: trend.svg
+            at:
+              - 110
+              - 280
+            w: 1060
+      - say: 流行色の流れの図です。色や形、位置関係に注目してください。
+  - board: whiteboard
+    steps:
+      - say: 国際会議。インターカラーが、各国の代表の意見を集めて方向性を決める、約24か月前。
+        show:
+          - type: title
+            text: 流行色が決まる流れ（つづき）
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**国際会議**"
+            text: "**インターカラー**が、各国の代表の意見を集めて**方向性**を決める（**約24か月前**）"
+      - say: 国内発表。日本流行色協会などが、国内向けの流行色を発表する、約18か月前〜。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**国内発表**"
+            text: 日本流行色協会などが、**国内向けの流行色**を発表する（約18か月前〜）
+        read: 国内発表。日本流行色協会などが、国内向けの流行色を発表する、約18か月前から。
+      - say: 素材・企画。糸・生地・アパレルの企画に反映される。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**素材・企画**"
+            text: 糸・生地・アパレルの企画に反映される
+  - board: whiteboard
+    steps:
+      - say: 店頭。商品として並ぶ。
+        show:
+          - type: title
+            text: 流行色が決まる流れ（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**店頭**"
+            text: 商品として並ぶ
+      - say: 消費者。選ばれて、定着または飽きられる。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**消費者**"
+            text: 選ばれて、**定着**または**飽きられる**
+  - board: whiteboard
+    steps:
+      - say: 次は、流行が生まれる背景です。社会・経済。不況期は落ち着いた色、好況期は明るい色が好まれやすい。
+        show:
+          - type: title
+            text: 流行が生まれる背景
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**社会・経済**"
+            text: 不況期は**落ち着いた色**、好況期は**明るい色**が好まれやすい
+      - say: ライフスタイル。健康志向、自然な緑・ベージュ。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**ライフスタイル**"
+            text: 健康志向→**自然な緑・ベージュ**
+      - say: 技術・素材。新素材・新しい染色技術。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**技術・素材**"
+            text: 新素材・新しい染色技術
+  - board: whiteboard
+    steps:
+      - say: 文化・芸術。展覧会、映画、人物の影響。
+        show:
+          - type: title
+            text: 流行が生まれる背景（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**文化・芸術**"
+            text: 展覧会、映画、人物の影響
+      - say: サイクル。流行はある周期で繰り返す、リバイバル。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**サイクル**"
+            text: 流行は**ある周期**で繰り返す（**リバイバル**）
+  - board: whiteboard
+    steps:
+      - say: 次は、流行の波です。導入期。一部の感度の高い人が使い始める。
+        show:
+          - type: title
+            text: 流行の波
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**導入期**"
+            text: 一部の**感度の高い**人が使い始める
+      - say: 成長期。多くの人が取り入れる。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**成長期**"
+            text: 多くの人が取り入れる
+      - say: 最盛期。誰もが使っている。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**最盛期**"
+            text: 誰もが使っている
+  - board: whiteboard
+    steps:
+      - say: 衰退期。古く感じられ、飽きられる。
+        show:
+          - type: title
+            text: 流行の波（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**衰退期**"
+            text: 古く感じられ、**飽きられる**
+  - board: whiteboard
+    steps:
+      - say: 次は、色彩の流行に関する用語です。トレンドカラー。その時期に流行している色。
+        show:
+          - type: title
+            text: 色彩の流行に関する用語
+          - type: box
+            color: yellow
+            w: 1100
+            title: "**トレンドカラー**"
+            text: その時期に流行している色
+      - say: ベーシックカラー。流行に左右されない定番の色、紺・黒・白・グレー・ベージュなど。
+        show:
+          - type: box
+            color: pink
+            w: 1100
+            title: "**ベーシックカラー**"
+            text: "**流行に左右されない**定番の色（紺・黒・白・グレー・ベージュなど）"
+      - say: アクセントカラー。差し色。流行色を小物などに少し取り入れるのに向く。
+        show:
+          - type: box
+            color: blue
+            w: 1100
+            title: "**アクセントカラー**"
+            text: 差し色。**流行色**を小物などに**少し**取り入れるのに向く
+  - board: whiteboard
+    steps:
+      - say: シーズンカラー。季節ごとの色、春夏・秋冬。
+        show:
+          - type: title
+            text: 色彩の流行に関する用語（つづき）
+          - type: box
+            color: green
+            w: 1100
+            title: "**シーズンカラー**"
+            text: "**季節**ごとの色（春夏・秋冬）"
+      - say: 流行色は、ベーシックカラーを中心に、アクセントとして少し取り入れると、使いやすくなります。
+        show:
+          - type: text
+            text: 流行色は、ベーシックカラーを中心に、アクセントとして少し取り入れると、使いやすくなります。
+            w: 1100
+  - board: whiteboard
+    steps:
+      - say: 最後に、この単元で覚えることを、もう一度確認しましょう。
+        show:
+          - type: title
+            text: まとめ
+          - type: list
+            items:
+              - ① 流行色：その時期に広く好まれる色。時代の雰囲気を映す。
+              - ② 国際的な流行色は、国際流行色委員会（インターカラー）が、約2年前に決める。（年2回、春夏と秋冬）
+              - ③ 日本では、一般財団法人日本流行色協会（JAFCA）が、国内の流行色（JAFCAカラーなど）を発表している。
+      - say: 流行色、その時期に広く好まれる色。時代の雰囲気を映す。国際的な流行色は、国際流行色委員会、インターカラー、が、約2年前に決める。、年2回、春夏と秋冬。日本では、一般財団法人日本流行色協会、JAFCA、が、国内の流行色、JAFCAカラーなど、を発表している。これで、この単元は終わりです。
+        read: 流行色、その時期に広く好まれる色。時代の雰囲気を映す。国際的な流行色は、国際流行色委員会、インターカラー、が、約2年前に決める。、年2回、春夏と秋冬。日本では、一般財団法人日本流行色協会、ジャフカ、が、国内の流行色、ジャフカカラーなど、を発表している。これで、この単元は終わりです。

@@ -1,0 +1,813 @@
+title: 記号・色名・用語の一問一答
+scenes:
+  - board: whiteboard
+    steps:
+      - say: 「記号・色名・用語の一問一答」です。色彩検定で問われやすい記号・色名・用語を、一問一答で確認します
+        show:
+          - type: title
+            text: 記号・色名・用語の一問一答
+  - board: whiteboard
+    steps:
+      - say: 次は、使い方です。左の問いを見て、答えを隠して言えるか確認しましょう。、章末クイズと復習クイズもあわせて。
+        show:
+          - type: title
+            text: 使い方
+          - type: list
+            items:
+              - 左の**問い**を見て、**答えを隠して**言えるか確認しましょう。（**章末クイズ**と**復習クイズ**もあわせて）
+  - board: whiteboard
+    steps:
+      - say: 問い。光は電磁波の一種。目に見える範囲を何という？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 光は電磁波の一種。目に見える範囲を何という？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、可視光線、可視光。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 可視光線（可視光）
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。明るいところで働き、色を感じる細胞は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 明るいところで働き、色を感じる細胞は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、錐体。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 錐体
+            at:
+              - 80
+              - 400
+        read: 答えは、すいたい。
+  - board: whiteboard
+    steps:
+      - say: 問い。暗いところで働き、明暗だけを感じる細胞は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 暗いところで働き、明暗だけを感じる細胞は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、桿体。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 桿体
+            at:
+              - 80
+              - 400
+        read: 答えは、かんたい。
+  - board: whiteboard
+    steps:
+      - say: 問い。暗いところで青緑が明るく見える現象は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 暗いところで青緑が明るく見える現象は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、プルキンエ現象。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: プルキンエ現象
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。三色説を唱えたのは？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 三色説を唱えたのは？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、ヤング・ヘルムホルツ。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: ヤング・ヘルムホルツ
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。反対色説を唱えたのは？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 反対色説を唱えたのは？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、ヘリング。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: ヘリング
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。照明が変わっても物の色が同じに見える性質は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 照明が変わっても物の色が同じに見える性質は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、色の恒常性。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 色の恒常性
+            at:
+              - 80
+              - 400
+        read: 答えは、色のこうじょうせい。
+  - board: whiteboard
+    steps:
+      - say: 問い。光の三原色は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 光の三原色は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、R、赤、・G、緑、・B、青。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: R（赤）・G（緑）・B（青）
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。色料の三原色は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 色料の三原色は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、C、シアン、・M、マゼンタ、・Y、イエロー。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: C（シアン）・M（マゼンタ）・Y（イエロー）
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。赤と緑の光を混ぜると？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 赤と緑の光を混ぜると？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、黄。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 黄
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。シアンとマゼンタの色料を混ぜると？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: シアンとマゼンタの色料を混ぜると？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、青。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 青
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。色温度の単位は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 色温度の単位は？
+            at:
+              - 80
+              - 200
+        read: 問い。いろおんどの単位は？
+        pause: 3
+      - say: 答えは、K、ケルビン。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: K（ケルビン）
+            at:
+              - 80
+              - 400
+        read: 答えは、ケルビン、ケルビン。
+  - board: whiteboard
+    steps:
+      - say: 問い。演色性を示す数値は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 演色性を示す数値は？
+            at:
+              - 80
+              - 200
+        read: 問い。えんしょくせいを示す数値は？
+        pause: 3
+      - say: 答えは、平均演色評価数、Ra。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 平均演色評価数（Ra）
+            at:
+              - 80
+              - 400
+        read: 答えは、平均演色評価数、アールエー。
+  - board: whiteboard
+    steps:
+      - say: 問い。分光分布が違うのに同じ色に見えるのは？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 分光分布が違うのに同じ色に見えるのは？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、条件等色、メタメリズム。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 条件等色（メタメリズム）
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。マンセルの三属性の記号は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: マンセルの三属性の記号は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、H、色相、・V、明度、・C、彩度。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: H（色相）・V（明度）・C（彩度）
+            at:
+              - 80
+              - 400
+        read: 答えは、H、しきそう、・V、めいど、・C、さいど。
+  - board: whiteboard
+    steps:
+      - say: 問い。5R4/14は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 5R 4/14 は？
+            at:
+              - 80
+              - 200
+        read: 問い。5R4の14は？
+        pause: 3
+      - say: 答えは、色相5R、明度4、彩度14、赤の鮮やかな色。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 色相5R、明度4、彩度14（赤の鮮やかな色）
+            at:
+              - 80
+              - 400
+        read: 答えは、しきそう5R、めいど4、さいど14、赤の鮮やかな色。
+  - board: whiteboard
+    steps:
+      - say: 問い。無彩色の記号は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 無彩色の記号は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、N、例、N5。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: N（例：N5）
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。PCCSの色相数は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: PCCSの色相数は？
+            at:
+              - 80
+              - 200
+        read: 問い。ピーシーシーエスのしきそう数は？
+        pause: 3
+      - say: 答えは、24。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: "24"
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。PCCSで鮮やかなトーンは？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: PCCSで鮮やかなトーンは？
+            at:
+              - 80
+              - 200
+        read: 問い。ピーシーシーエスで鮮やかなトーンは？
+        pause: 3
+      - say: 答えは、ビビッド、v。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: ビビッド（v）
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。PCCSで最も明るくて彩度の低いトーンは？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: PCCSで最も明るくて彩度の低いトーンは？
+            at:
+              - 80
+              - 200
+        read: 問い。ピーシーシーエスで最も明るくてさいどの低いトーンは？
+        pause: 3
+      - say: 答えは、ペール、p。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: ペール（p）
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。XYZ表色系で色を平面に表した図は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: XYZ表色系で色を平面に表した図は？
+            at:
+              - 80
+              - 200
+        read: 問い。エックスワイゼット表色系で色を平面に表した図は？
+        pause: 3
+      - say: 答えは、xy色度図。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: xy色度図
+            at:
+              - 80
+              - 400
+        read: 答えは、エックスワイ色度図。
+  - board: whiteboard
+    steps:
+      - say: 問い。JISの色名の規格は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: JISの色名の規格は？
+            at:
+              - 80
+              - 200
+        read: 問い。ジスの色名の規格は？
+        pause: 3
+      - say: 答えは、JISZ8102。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: JIS Z 8102
+            at:
+              - 80
+              - 400
+        read: 答えは、ジスZ8102。
+  - board: whiteboard
+    steps:
+      - say: 問い。基本色名は何色？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 基本色名は何色？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、有彩色10と無彩色3＝13色。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 有彩色10＋無彩色3＝13色
+            at:
+              - 80
+              - 400
+        read: 答えは、有彩色10と無彩色3イコール13色。
+  - board: whiteboard
+    steps:
+      - say: 問い。系統色名は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 系統色名は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、基本色名と修飾語で表す色名。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 基本色名＋修飾語で表す色名
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。固有色名は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 固有色名は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、慣用色名など固有の名前をもつ色名。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 慣用色名など固有の名前をもつ色名
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。色相差8〜10の配色は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 色相差8〜10の配色は？
+            at:
+              - 80
+              - 200
+        read: 問い。しきそう差8から10の配色は？
+        pause: 3
+      - say: 答えは、対照色相配色。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 対照色相配色
+            at:
+              - 80
+              - 400
+        read: 答えは、対照しきそう配色。
+  - board: whiteboard
+    steps:
+      - say: 問い。単調な配色に小面積の対照色を加える技法は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 単調な配色に小面積の対照色を加える技法は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、アクセントカラー。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: アクセントカラー
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。青・白・赤の3色配色は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 青・白・赤の3色配色は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、トリコロール。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: トリコロール
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。安全色の緑の意味は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 安全色の緑の意味は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、安全状態・進行・救護・衛生。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: 安全状態・進行・救護・衛生
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。色覚の違いに配慮したデザインは？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 色覚の違いに配慮したデザインは？
+            at:
+              - 80
+              - 200
+        read: 問い。しっかくの違いに配慮したデザインは？
+        pause: 3
+      - say: 答えは、カラーユニバーサルデザイン。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: カラーユニバーサルデザイン
+            at:
+              - 80
+              - 400
+  - board: whiteboard
+    steps:
+      - say: 問い。国際流行色を決める組織は？
+        show:
+          - type: title
+            text: 一問一答
+          - type: box
+            color: blue
+            w: 1100
+            title: 問い
+            text: 国際流行色を決める組織は？
+            at:
+              - 80
+              - 200
+        pause: 3
+      - say: 答えは、インターカラー。
+        show:
+          - type: box
+            color: yellow
+            w: 1100
+            title: 答え
+            text: インターカラー
+            at:
+              - 80
+              - 400
