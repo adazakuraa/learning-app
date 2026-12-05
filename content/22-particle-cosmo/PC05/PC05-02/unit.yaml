@@ -3,3 +3,8 @@ code: PC05-02
 title: 核融合で光る星
 order: 2
 summary: 星が重力と圧力のつり合いでできていること、中心で水素がヘリウムに変わる核融合、そして質量と寿命の関係を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 365
+  narration: VOICEVOX:ずんだもん

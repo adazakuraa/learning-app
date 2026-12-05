@@ -3,3 +3,8 @@ code: PC05-04
 title: 元素の起源
 order: 4
 summary: 鉄までの元素は恒星の中で、それより重い元素は中性子星の合体などで、どのようにつくられたのかを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 299
+  narration: VOICEVOX:ずんだもん
