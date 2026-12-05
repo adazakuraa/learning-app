@@ -3,3 +3,8 @@ code: CL06-01
 title: 色を表す方法：色名と表色系
 order: 1
 summary: 色を言葉で伝える色名と、記号や数値で正確に表す表色系の違いを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 236
+  narration: VOICEVOX:ずんだもん

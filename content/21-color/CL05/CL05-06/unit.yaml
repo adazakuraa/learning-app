@@ -3,3 +3,8 @@ code: CL05-06
 title: 照明計画の基本
 order: 6
 summary: 照明の方式と、場所に合わせた光の色・明るさの選び方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 282
+  narration: VOICEVOX:ずんだもん
