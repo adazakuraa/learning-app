@@ -3,3 +3,8 @@ code: CL04-03
 title: 中間混色：併置混色と回転混色
 order: 3
 summary: 混ぜた色の平均の明るさになる混色。並べて見る併置混色と、回して見る回転混色を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 203
+  narration: VOICEVOX:ずんだもん
