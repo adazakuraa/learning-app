@@ -3,3 +3,8 @@ code: CL02-04
 title: 明順応・暗順応とプルキンエ現象
 order: 4
 summary: 明るさの変化に目が慣れる仕組みと、暗くなると赤が暗く見える現象を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 204
+  narration: VOICEVOX:ずんだもん
