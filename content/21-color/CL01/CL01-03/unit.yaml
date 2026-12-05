@@ -3,3 +3,8 @@ code: CL01-03
 title: 光源色と物体色
 order: 3
 summary: 自分で光る色（光源色）と、光を反射・透過して見える色（物体色）の違いを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 207
+  narration: VOICEVOX:ずんだもん
