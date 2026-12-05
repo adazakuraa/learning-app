@@ -3,3 +3,8 @@ code: PC02-02
 title: 力を伝える粒子
 order: 2
 summary: 4つの力のうち3つを伝えるゲージ粒子と、ファインマン図の読み方、力が届く距離と粒子の質量の関係を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 315
+  narration: VOICEVOX:ずんだもん
