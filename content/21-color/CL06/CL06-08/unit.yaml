@@ -3,3 +3,8 @@ code: CL06-08
 title: NCS（ナチュラル・カラー・システム）
 order: 8
 summary: 人の色知覚に基づいて、6つの原色の割合で色を表すNCSを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 211
+  narration: VOICEVOX:ずんだもん
