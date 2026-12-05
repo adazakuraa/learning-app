@@ -3,3 +3,8 @@ code: CL09-04
 title: 色の共感覚：味・音・形
 order: 4
 summary: 色と味・音・形・温度などの結びつきを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 222
+  narration: VOICEVOX:ずんだもん
