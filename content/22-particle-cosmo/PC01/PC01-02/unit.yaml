@@ -3,3 +3,8 @@ code: PC01-02
 title: 自然界の4つの力
 order: 2
 summary: 自然界のあらゆる現象をつくる4つの力（強い力・電磁気力・弱い力・重力）の違いを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 275
+  narration: VOICEVOX:ずんだもん
