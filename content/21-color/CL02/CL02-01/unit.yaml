@@ -3,3 +3,8 @@ code: CL02-01
 title: 眼の構造と働き
 order: 1
 summary: 光が眼に入って網膜に像を結ぶまでの経路と、各部分の働きを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 180
+  narration: VOICEVOX:ずんだもん
