@@ -59,6 +59,7 @@ export function hueWheel(colors, labels = [], o = {}) {
       b += `<text x="${cx + rr * Math.cos(am)}" y="${cy + rr * Math.sin(am) + 5}" font-size="${o.lsize ?? 14}" font-weight="bold" fill="${inkOn(c)}" text-anchor="middle">${labels[i]}</text>`;
     }
   });
+  if (o.outer) o.outer.forEach((t, i) => { if (!t) return; const am = -Math.PI / 2 + (i / n) * 2 * Math.PI; b += `<text x="${cx + (R + 24) * Math.cos(am)}" y="${cy + (R + 24) * Math.sin(am) + 5}" font-size="${o.osize ?? 15}" font-weight="bold" fill="${K.ink}" text-anchor="middle">${t}</text>`; });
   if (o.center) b += o.center.split('\n').map((l, i, a) => text(cx, cy + 6 + (i - (a.length - 1) / 2) * 24, l, { size: 18, anchor: 'middle', weight: 'bold', color: 'gray' })).join('');
   b += (o.extra ?? '');
   return wrap(W, H, b, o.title);
@@ -128,3 +129,30 @@ export function curveChart(curves, o = {}) {
 }
 /** 正規分布風のなめらかな山（中心 mu, 幅 sd, 0〜1）を点列にする */
 export const bell = (mu, sd, n = 60) => Array.from({ length: n + 1 }, (_, i) => { const x = i / n; return [x, Math.exp(-((x - mu) ** 2) / (2 * sd * sd))]; });
+
+// ---- xy色度図（色つき）----
+const inPoly = (x, y, poly) => { let c = false; for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) { const [xi, yi] = poly[i], [xj, yj] = poly[j]; if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) c = !c; } return c; };
+const xyToHex = (x, y) => { const X = x / y, Y = 1, Z = (1 - x - y) / y; let r = 3.2406 * X - 1.5372 * Y - 0.4986 * Z, g = -0.9689 * X + 1.8758 * Y + 0.0415 * Z, b = 0.0557 * X - 0.204 * Y + 1.057 * Z; const m = Math.max(r, g, b, 1e-6); [r, g, b] = [r, g, b].map((v) => { v = Math.max(0, v / m); return 255 * (v <= 0.0031308 ? 12.92 * v : 1.055 * Math.pow(v, 1 / 2.4) - 0.055); }); return rgb2hex([r, g, b]); };
+export function chromaticity(o = {}) {
+  const S = o.size ?? 440, L = 56, T = 24, k = S / 0.85; // 0〜0.85 を S px に
+  const X = (x) => L + x * k, Y = (y) => T + (0.85 - y) * k;
+  const poly = LOCUS.map(([, x, y]) => [x, y]);
+  let b = `<defs><clipPath id="hs"><path d="${poly.map(([x, y], i) => `${i ? 'L' : 'M'}${X(x).toFixed(1)} ${Y(y).toFixed(1)}`).join(' ')} Z"/></clipPath></defs><g clip-path="url(#hs)">`;
+  const step = 0.012;
+  for (let x = 0; x < 0.8; x += step) for (let y = 0.004; y < 0.85; y += step) if (inPoly(x + step / 2, y + step / 2, poly)) b += `<rect x="${X(x).toFixed(1)}" y="${(Y(y + step)).toFixed(1)}" width="${(step * k + 0.6).toFixed(1)}" height="${(step * k + 0.6).toFixed(1)}" fill="${xyToHex(x + step / 2, y + step / 2)}"/>`;
+  b += '</g>';
+  b += `<path d="${poly.map(([x, y], i) => `${i ? 'L' : 'M'}${X(x).toFixed(1)} ${Y(y).toFixed(1)}`).join(' ')} Z" fill="none" stroke="#4b5563" stroke-width="2"/>`;
+  b += `<path d="M${L} ${T} V${T + 0.85 * k} H${L + 0.85 * k}" stroke="#9aa0a8" stroke-width="2" fill="none"/>`;
+  for (const t of [0, 0.2, 0.4, 0.6, 0.8]) b += text(X(t), T + 0.85 * k + 22, t.toFixed(1), { size: 14, anchor: 'middle', color: 'gray' }) + text(L - 10, Y(t) + 5, t.toFixed(1), { size: 14, anchor: 'end', color: 'gray' });
+  b += text(L + 0.85 * k / 2 + 40, T + 0.85 * k + 46, 'x', { size: 17, anchor: 'middle', weight: 'bold', color: 'gray' }) + text(18, T + 0.85 * k / 2, 'y', { size: 17, anchor: 'middle', weight: 'bold', color: 'gray' });
+  // 波長ラベル（外側へ）
+  const cx = 0.33, cy = 0.33;
+  for (const w of o.waves ?? [480, 500, 520, 540, 560, 580, 600, 620]) {
+    const p = LOCUS.find((q) => q[0] === w); if (!p) continue;
+    const dx = p[1] - cx, dy = p[2] - cy, d = Math.hypot(dx, dy), px = X(p[1]) + (dx / d) * 22, py = Y(p[2]) - (dy / d) * 22;
+    b += `<circle cx="${X(p[1])}" cy="${Y(p[2])}" r="3.2" fill="#1f2328"/>` + text(px, py + 5, String(w), { size: 14, anchor: 'middle', weight: 'bold' });
+  }
+  b += o.extra ?? '';
+  b += `<circle cx="${X(0.3127)}" cy="${Y(0.329)}" r="5" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>`;
+  return wrap(L + 0.85 * k + 150, T + 0.85 * k + 56, b, o.title);
+}
