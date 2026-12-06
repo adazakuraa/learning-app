@@ -3,3 +3,8 @@ code: CL12-06
 title: 環境と色彩
 order: 6
 summary: 色と熱・省エネ・緑化・自然環境の関係など、環境にやさしい色の使い方を学びます。3級範囲の「環境」の分野です。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 195
+  narration: VOICEVOX:ずんだもん
