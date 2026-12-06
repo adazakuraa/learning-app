@@ -3,3 +3,8 @@ code: CL01-05
 title: 色が見えるそのほかの仕組み：散乱・干渉・回折
 order: 5
 summary: 空が青く夕焼けが赤い理由、シャボン玉やCDの虹色、モルフォチョウの構造色を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 201
+  narration: VOICEVOX:ずんだもん

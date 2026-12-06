@@ -3,3 +3,8 @@ code: CL11-02
 title: 流行色とトレンドカラー
 order: 2
 summary: 流行色（トレンドカラー）がどう決まり、どう広がるのかを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 208
+  narration: VOICEVOX:ずんだもん

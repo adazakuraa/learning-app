@@ -3,3 +3,8 @@ code: CL03-05
 title: 残像と錯視
 order: 5
 summary: 見たあとに残る色（残像）と、色が実際と違って見える現象を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 196
+  narration: VOICEVOX:ずんだもん

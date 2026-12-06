@@ -3,3 +3,8 @@ code: CL06-10
 title: 色の測定と色差
 order: 10
 summary: 色を測る方法（測色計）と、2つの色の違いを数値で表す色差（ΔE）を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 232
+  narration: VOICEVOX:ずんだもん

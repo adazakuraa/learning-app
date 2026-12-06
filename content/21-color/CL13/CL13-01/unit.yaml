@@ -3,3 +3,8 @@ code: CL13-01
 title: 商品・パッケージ・広告の色彩
 order: 1
 summary: 商品や広告で、色が購買や認知に果たす役割を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 266
+  narration: VOICEVOX:ずんだもん

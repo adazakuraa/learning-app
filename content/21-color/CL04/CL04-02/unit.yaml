@@ -3,3 +3,8 @@ code: CL04-02
 title: 減法混色：色料の三原色
 order: 2
 summary: 絵の具やインクを重ねると暗くなる混色。シアン・マゼンタ・イエローの組み合わせを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 290
+  narration: VOICEVOX:ずんだもん
