@@ -3,3 +3,8 @@ code: PC01-03
 title: 相対性理論と量子論の最小限
 order: 3
 summary: 素粒子の世界を理解するのに欠かせない、E＝mc²と不確定性原理を、式の意味から学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 368
+  narration: VOICEVOX:ずんだもん

@@ -3,3 +3,8 @@ code: PC06-04
 title: 重力波
 order: 4
 summary: 時空のさざなみである重力波の予言から、LIGOによる初検出、中性子星合体の観測までを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 423
+  narration: VOICEVOX:ずんだもん

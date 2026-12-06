@@ -3,3 +3,8 @@ code: CL05-04
 title: メタメリズム（条件等色）
 order: 4
 summary: 分光分布が違う2つの物が、ある光の下でだけ同じ色に見える現象を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 204
+  narration: VOICEVOX:ずんだもん

@@ -3,3 +3,8 @@ code: CL06-02
 title: 色の三属性：色相・明度・彩度
 order: 2
 summary: 色を表す3つの要素（色相・明度・彩度）と、色相環・補色・純色を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 203
+  narration: VOICEVOX:ずんだもん

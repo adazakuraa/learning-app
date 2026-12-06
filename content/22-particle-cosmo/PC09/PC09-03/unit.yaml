@@ -3,3 +3,8 @@ code: PC09-03
 title: 暗黒物質の正体にせまる
 order: 3
 summary: 暗黒物質の有力な候補（WIMP、アクシオンなど）と、直接検出・間接検出・加速器という3つの探し方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 401
+  narration: VOICEVOX:ずんだもん

@@ -3,3 +3,8 @@ code: CL13-04
 title: カラーユニバーサルデザイン
 order: 4
 summary: 色の見え方が人によって異なることに配慮した、誰にもわかりやすい配色のしかたを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 263
+  narration: VOICEVOX:ずんだもん

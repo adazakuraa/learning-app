@@ -3,3 +3,8 @@ code: CL02-05
 title: 色順応と色の恒常性
 order: 5
 summary: 照明の色が変わっても物の色が変わらないように感じる、目と脳の働きを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 176
+  narration: VOICEVOX:ずんだもん

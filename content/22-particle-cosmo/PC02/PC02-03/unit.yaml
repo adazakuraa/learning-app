@@ -3,3 +3,8 @@ code: PC02-03
 title: ヒッグス粒子と質量の起源
 order: 3
 summary: ヒッグス場がどのように素粒子に質量を与えるのかを、ポテンシャルの形と微分を使って学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 356
+  narration: VOICEVOX:ずんだもん

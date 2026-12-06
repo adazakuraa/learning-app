@@ -3,3 +3,8 @@ code: CL01-06
 title: 色の分類と色の現れ方
 order: 6
 summary: 有彩色・無彩色、色の現れ方（面色・表面色・光源色など）を整理します。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 233
+  narration: VOICEVOX:ずんだもん

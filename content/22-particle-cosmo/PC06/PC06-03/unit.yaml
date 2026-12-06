@@ -3,3 +3,8 @@ code: PC06-03
 title: ブラックホール
 order: 3
 summary: アインシュタイン方程式の最初の厳密解であるシュワルツシルト解から、ブラックホールの性質と最新の観測までを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 449
+  narration: VOICEVOX:ずんだもん

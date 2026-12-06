@@ -3,3 +3,8 @@ code: CL06-07
 title: オストワルト表色系
 order: 7
 summary: 白色量・黒色量・純色量で色を表すオストワルト表色系と、等色相三角形を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 248
+  narration: VOICEVOX:ずんだもん

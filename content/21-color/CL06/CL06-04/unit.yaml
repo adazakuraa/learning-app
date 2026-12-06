@@ -3,3 +3,8 @@ code: CL06-04
 title: 顕色系：マンセルとオストワルトの考え方
 order: 4
 summary: 色票を並べて色を表す「顕色系」の特徴と、代表的な4つの表色系を整理します。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 200
+  narration: VOICEVOX:ずんだもん

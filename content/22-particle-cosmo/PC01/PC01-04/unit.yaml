@@ -3,3 +3,8 @@ code: PC01-04
 title: この科目で使う数学の道具
 order: 4
 summary: 指数、自然単位、微分、総和記号など、この科目の式を読むために必要な数学を、ひとつずつ確認します。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 330
+  narration: VOICEVOX:ずんだもん

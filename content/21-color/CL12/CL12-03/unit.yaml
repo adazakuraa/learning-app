@@ -3,3 +3,8 @@ code: CL12-03
 title: 色彩と心理・生理
 order: 3
 summary: 部屋の色が、暖かさ・広さ・重さ・時間の感じ方に与える影響を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 197
+  narration: VOICEVOX:ずんだもん

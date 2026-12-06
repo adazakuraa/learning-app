@@ -3,3 +3,8 @@ code: PC06-02
 title: アインシュタイン方程式
 order: 2
 summary: 一般相対性理論の中心にあるアインシュタイン方程式を、計量やテンソルの意味から1つずつ読み解いていきます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 466
+  narration: VOICEVOX:ずんだもん

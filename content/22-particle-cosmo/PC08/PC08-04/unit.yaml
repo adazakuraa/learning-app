@@ -3,3 +3,8 @@ code: PC08-04
 title: インフレーション理論
 order: 4
 summary: ビッグバン宇宙論が抱える問題（地平線問題・平坦性問題）を解決するインフレーション理論を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 369
+  narration: VOICEVOX:ずんだもん

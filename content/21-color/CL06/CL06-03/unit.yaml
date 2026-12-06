@@ -3,3 +3,8 @@ code: CL06-03
 title: 色立体
 order: 3
 summary: 三属性を立体に整理した色立体の形と、断面（等色相面・等明度面）の読み方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 167
+  narration: VOICEVOX:ずんだもん

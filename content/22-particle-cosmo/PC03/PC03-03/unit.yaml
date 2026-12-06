@@ -3,3 +3,8 @@ code: PC03-03
 title: 宇宙線とニュートリノ観測
 order: 3
 summary: 宇宙線の発見から、カミオカンデ、スーパーカミオカンデによるニュートリノ観測までを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 354
+  narration: VOICEVOX:ずんだもん

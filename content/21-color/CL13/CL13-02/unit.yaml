@@ -3,3 +3,8 @@ code: CL13-02
 title: ブランドと色
 order: 2
 summary: コーポレートカラーやブランドカラーの役割と、色が与える企業イメージを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 260
+  narration: VOICEVOX:ずんだもん

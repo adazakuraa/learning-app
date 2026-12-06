@@ -3,3 +3,8 @@ code: PC02-01
 title: クォークとレプトン
 order: 1
 summary: 物質をつくる12種類の粒子（6種のクォークと6種のレプトン）と、3つの世代の考え方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 300
+  narration: VOICEVOX:ずんだもん

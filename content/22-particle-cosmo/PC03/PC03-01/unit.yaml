@@ -3,3 +3,8 @@ code: PC03-01
 title: 粒子はどう作られ、どう見つかるか
 order: 1
 summary: 加速器で粒子を加速して衝突させるしくみと、衝突で生まれた粒子を検出器がどう見分けるかを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 365
+  narration: VOICEVOX:ずんだもん

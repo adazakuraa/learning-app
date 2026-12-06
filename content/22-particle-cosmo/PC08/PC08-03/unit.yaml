@@ -3,3 +3,8 @@ code: PC08-03
 title: ビッグバン宇宙論
 order: 3
 summary: 宇宙が高温・高密度の火の玉から始まったとするビッグバン宇宙論と、その3つの証拠（膨張・軽元素・宇宙背景放射）を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 379
+  narration: VOICEVOX:ずんだもん

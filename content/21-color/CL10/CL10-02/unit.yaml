@@ -3,3 +3,8 @@ code: CL10-02
 title: 色彩調和論
 order: 2
 summary: 色彩調和について考えた、シュヴルール・ルード・オストワルト・ムーン＆スペンサー・ジャッド・イッテンの考え方を学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 329
+  narration: VOICEVOX:ずんだもん

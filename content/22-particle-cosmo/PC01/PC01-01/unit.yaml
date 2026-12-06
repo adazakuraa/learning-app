@@ -3,3 +3,8 @@ code: PC01-01
 title: 原子から素粒子へ
 order: 1
 summary: 物質を細かく分けていくと原子、原子核、陽子・中性子、そしてクォークに行き着く道すじを学びます。
+video:
+  src: video.mp4
+  captions: captions.vtt
+  duration: 322
+  narration: VOICEVOX:ずんだもん
