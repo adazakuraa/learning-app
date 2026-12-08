@@ -168,6 +168,33 @@ export function SettingsPage() {
         </div>
       </section>
 
+      <section className="card form" id="credits">
+        <h2>クレジット・利用規約</h2>
+        <p className="muted small">
+          動画のナレーション音声には、無料の音声合成ソフトウェア VOICEVOX を使用しています。各単元の動画の下にも同じクレジットを表記しています。
+        </p>
+        <p>
+          <b>VOICEVOX:ずんだもん</b>
+        </p>
+        <ul className="muted small">
+          <li>
+            <a href="https://voicevox.hiroshiba.jp/" target="_blank" rel="noopener noreferrer">
+              VOICEVOX 公式サイト
+            </a>
+            ／
+            <a href="https://voicevox.hiroshiba.jp/term/" target="_blank" rel="noopener noreferrer">
+              VOICEVOX 利用規約
+            </a>
+          </li>
+          <li>
+            <a href="https://zunko.jp/con_ongen_kiyaku.html" target="_blank" rel="noopener noreferrer">
+              ずんだもん 音声ライブラリ 利用規約（東北ずん子・ずんだもんプロジェクト）
+            </a>
+          </li>
+        </ul>
+        <p className="muted small">生成した音声を利用する際は、上記の各利用規約に従い、クレジット表記（VOICEVOX:キャラクター名）を行います。</p>
+      </section>
+
       {msg && <div className="notice">{msg}</div>}
     </div>
   );
